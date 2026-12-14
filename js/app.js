@@ -208,7 +208,7 @@
       const delta = E.punteggioTurno(g, turno.esiti)[i];
       mostra("gioco", `
         <header class="barra">
-          <button class="tondo" data-az="pausa" aria-label="Pausa">❚❚</button>
+          <button class="btn giallo tasto-pausa" data-az="pausa">❚❚ Pausa</button>
           <div class="tempo" role="timer"><span id="secondi"></span><i id="miccia"></i></div>
           <div class="parziale" style="--c:${COLORI[i]}"><b>${delta > 0 ? "+" : ""}${delta}</b><small>turno</small></div>
         </header>
