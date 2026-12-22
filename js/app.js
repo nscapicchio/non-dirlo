@@ -16,6 +16,26 @@
     squadre: [{ nome: "I Rossi", giocatori: "" }, { nome: "I Blu", giocatori: "" }],
     opzioni: { ...E.DEFAULTS }
   });
+  bozza.opzioniMimi = bozza.opzioniMimi || { ...E.DEFAULTS, durata: 90 };
+  let gioco = "parole";                       // "parole" | "mimi"
+  const mimi = () => gioco === "mimi";
+  const opzioni = () => mimi() ? bozza.opzioniMimi : bozza.opzioni;
+  const inCorso = () => partita && partita.vincitore === null && (partita.gioco || "parole") === gioco;
+
+  // ---------- titoli del giorno ----------
+  let notizie = leggi("titoli", window.TITOLI || { data: "", titoli: [] });
+  if (window.TITOLI && window.TITOLI.data > notizie.data) notizie = window.TITOLI;
+  async function aggiornaTitoli() {
+    if (window.TITOLI) return;               // versione in un solo file: titoli incorporati
+    try {
+      const r = await fetch("titoli.json", { cache: "no-store" });
+      if (!r.ok) return;
+      notizie = await r.json();
+      scrivi("titoli", notizie);
+      if (["menu", "opzioni"].includes(vista)) vai(vista);
+    } catch { /* offline: restano quelli salvati */ }
+  }
+  const dataTitoli = () => notizie.data ? notizie.data.split("-").reverse().join("/") : "non disponibili";
 
   const categorie = () => ({ ...M.categorie, mie: { nome: "Le mie carte", icona: "✍️" } });
   const tutteLeCarte = () => M.carte.concat(mie.map(c => ({ ...c, cat: "mie", id: "mie:" + c.parola })));
@@ -78,7 +98,7 @@
     window.scrollTo(0, 0);
   }
 
-  const testata = (titolo, indietro = "home") => `
+  const testata = (titolo, indietro = "menu") => `
     <header class="testata">
       <button class="tondo" data-vai="${indietro}" aria-label="Indietro">←</button>
       <h1>${titolo}</h1>
@@ -86,27 +106,46 @@
 
   const VISTE = {
     home() {
-      const inCorso = partita && partita.vincitore === null;
       mostra("home", `
         <img class="marchio" src="icons/bollo.png" alt="E-Way" width="240" height="217">
-        <div class="logo" aria-label="Non Dirlo!">
-          <span class="l1">NON</span><span class="l2">DIRLO!</span><span class="censura" aria-hidden="true"></span>
-        </div>
-        <p class="motto">Fai indovinare la parola senza pronunciare quelle proibite.</p>
+        <p class="motto">A che gioco giochiamo?</p>
+        <button class="scelta parole" data-gioco="parole"><span>🤐</span><b>Non Dirlo!</b><small>Indovina senza le parole vietate</small></button>
+        <button class="scelta mimi" data-gioco="mimi"><span>🎭</span><b>Act the News!</b><small>Mima un titolo del giorno</small></button>`);
+    },
+
+    menu() {
+      mostra("menu home", `
+        <button class="btn chiaro indietro" data-vai="home">← Cambia gioco</button>
+        <img class="marchio" src="icons/bollo.png" alt="E-Way" width="240" height="217">
+        ${mimi()
+          ? `<div class="logo" aria-label="Act the News!"><span class="l1">ACT THE</span><span class="l2">NEWS!</span></div>
+             <p class="motto">Mima il titolo del giorno. Vietato parlare.</p>`
+          : `<div class="logo" aria-label="Non Dirlo!"><span class="l1">NON</span><span class="l2">DIRLO!</span><span class="censura" aria-hidden="true"></span></div>
+             <p class="motto">Fai indovinare la parola senza pronunciare quelle proibite.</p>`}
         <nav class="menu">
-          ${inCorso ? `<button class="btn giallo grande" data-az="riprendi">Riprendi la partita</button>` : ""}
+          ${inCorso() ? `<button class="btn giallo grande" data-az="riprendi">Riprendi la partita</button>` : ""}
           <button class="btn rosso grande" data-vai="squadre">Nuova partita</button>
           <button class="btn chiaro" data-vai="regole">Come si gioca</button>
-          <button class="btn chiaro" data-vai="carte">Le mie carte <b class="pill">${mie.length}</b></button>
+          ${mimi() ? "" : `<button class="btn chiaro" data-vai="carte">Le mie carte <b class="pill">${mie.length}</b></button>`}
         </nav>
         <div class="interruttori">
           <button data-pref="audio" aria-pressed="${pref.audio}">${pref.audio ? "🔊" : "🔇"} Suoni</button>
           <button data-pref="vibra" aria-pressed="${pref.vibra}">${pref.vibra ? "📳" : "📴"} Vibrazione</button>
         </div>
-        <p class="nota">${tutteLeCarte().length} carte · 2–4 squadre · un solo telefono</p>`);
+        <p class="nota">${mimi() ? `${notizie.titoli.length} titoli del ${dataTitoli()}` : `${tutteLeCarte().length} carte`} · 2–4 squadre · un solo telefono</p>`);
     },
 
     regole() {
+      if (mimi()) return mostra("regole", testata("Come si gioca") + `
+        <ol class="regole-lista">
+          <li>Dividetevi in squadre (da 2 a 4).</li>
+          <li>A turno una persona <b>mima</b> il titolo sullo schermo; la sua squadra prova a indovinarlo.</li>
+          <li><b>Vietato</b> parlare, fare versi, scrivere o indicare oggetti con il nome che serve.</li>
+          <li><b>Indovinato</b> vale quando la squadra dice protagonisti e fatto principale: non serve la frase esatta.</li>
+          <li>Gli avversari controllano e, se il mimo parla, premono <b>Ha parlato!</b></li>
+          <li><b>Passa</b> cambia titolo, con un limite per turno.</li>
+        </ol>
+        <button class="btn rosso grande" data-vai="squadre">Giochiamo</button>`);
       mostra("regole", testata("Come si gioca") + `
         <ol class="regole-lista">
           <li><b>Dividetevi in squadre</b> (da 2 a 4), almeno due persone per squadra.</li>
@@ -137,7 +176,7 @@
     },
 
     opzioni() {
-      const o = bozza.opzioni;
+      const o = opzioni();
       const cats = categorie();
       const conta = id => tutteLeCarte().filter(c => c.cat === id).length;
       const scelte = o.categorie || Object.keys(cats);
@@ -148,17 +187,17 @@
       mostra("opzioni", testata("Regole", "squadre") +
         gruppo("durata", "Durata del turno", [[30, "30″"], [45, "45″"], [60, "60″"], [90, "90″"], [120, "2′"]]) +
         gruppo("passi", "Passi per turno", [[0, "0"], [1, "1"], [3, "3"], [5, "5"], [-1, "∞"]]) +
-        gruppo("penalita", "Parola vietata", [["meno", "−1 a voi"], ["avversari", "+1 avversari"], ["nessuna", "Nessuna"]]) +
+        gruppo("penalita", mimi() ? "Se il mimo parla" : "Parola vietata", [["meno", "−1 a voi"], ["avversari", "+1 avversari"], ["nessuna", "Nessuna"]]) +
         gruppo("fine", "Si vince", [["turni", "A turni"], ["punti", "A punti"]]) +
         (o.fine === "turni"
           ? gruppo("turni", "Turni per squadra", [[2, "2"], [3, "3"], [4, "4"], [6, "6"], [8, "8"]])
           : gruppo("punti", "Traguardo", [[10, "10"], [15, "15"], [25, "25"], [40, "40"], [60, "60"]])) + `
-        <fieldset class="opzione"><legend>Mazzi</legend><div class="mazzi">
+        ${mimi() ? `<p class="nota">${notizie.titoli.length} titoli del ${dataTitoli()} da ${esc([...new Set(notizie.titoli.map(t => t.fonte))].join(", "))}.</p>` : `<fieldset class="opzione"><legend>Mazzi</legend><div class="mazzi">
           ${Object.entries(cats).map(([id, c]) => `
             <button data-cat="${id}" aria-pressed="${scelte.includes(id) && conta(id) > 0}" ${conta(id) ? "" : "disabled"}>
               <span>${c.icona}</span>${c.nome}<small>${conta(id)}</small></button>`).join("")}
-        </div></fieldset>
-        <button class="btn rosso grande" data-az="inizia">Inizia la partita</button>`);
+        </div></fieldset>`}
+        <button class="btn rosso grande" data-az="inizia" ${mimi() && !notizie.titoli.length ? "disabled" : ""}>Inizia la partita</button>`);
     },
 
     carte() {
@@ -196,7 +235,7 @@
           <h2>${esc(chi || s.nome)}</h2>
           ${chi ? `<p class="di">squadra ${esc(s.nome)}</p>` : ""}
         </div>
-        <p class="controllo">Controlla le parole vietate: <b style="color:${COLORI[E.controllori(g)]}">${esc(contro.nome)}</b></p>
+        <p class="controllo">${mimi() ? "Controlla che non parli:" : "Controlla le parole vietate:"} <b style="color:${COLORI[E.controllori(g)]}">${esc(contro.nome)}</b></p>
         <button class="btn rosso grande" data-az="conto">Sono pronto, via!</button>`);
     },
 
@@ -213,14 +252,16 @@
           <div class="parziale" style="--c:${COLORI[i]}"><b>${delta > 0 ? "+" : ""}${delta}</b><small>turno</small></div>
         </header>
         <article class="carta" key="${turno.n}">
-          <div class="bersaglio"><small>${categorie()[c.cat].icona} ${categorie()[c.cat].nome}</small><h2>${esc(c.parola)}</h2></div>
-          <ul>${c.vietate.map(v => `<li>${esc(v)}</li>`).join("")}</ul>
+          ${mimi()
+            ? `<div class="bersaglio"><small>🗞️ ${esc(c.fonte)}</small></div><div class="titolone"><h2>${esc(c.parola)}</h2></div>`
+            : `<div class="bersaglio"><small>${categorie()[c.cat].icona} ${categorie()[c.cat].nome}</small><h2>${esc(c.parola)}</h2></div>
+          <ul>${c.vietate.map(v => `<li>${esc(v)}</li>`).join("")}</ul>`}
         </article>
         <button class="annulla" data-az="annulla" ${turno.esiti.length ? "" : "disabled"}>↶ Annulla ultima</button>
         <div class="comandi">
-          <button class="azione vietata" data-esito="vietata"><span>✋</span>Vietata!</button>
+          <button class="azione vietata" data-esito="vietata"><span>✋</span>${mimi() ? "Ha parlato!" : "Vietata!"}</button>
           <button class="azione passo" data-esito="passo" ${restanti === 0 ? "disabled" : ""}><span>↷</span>Passa <em>${restanti}</em></button>
-          <button class="azione ok" data-esito="ok"><span>✓</span>Indovinata</button>
+          <button class="azione ok" data-esito="ok"><span>✓</span>${mimi() ? "Indovinato" : "Indovinata"}</button>
         </div>`);
       aggiornaTempo();
     },
@@ -236,7 +277,7 @@
     riepilogo() {
       const g = partita, i = E.squadraDiTurno(g);
       const delta = E.punteggioTurno(g, turno.esiti);
-      const etichette = { ok: "✓ Indovinata", vietata: "✋ Vietata", passo: "↷ Passata", nulla: "— Non conta" };
+      const etichette = { ok: mimi() ? "✓ Indovinato" : "✓ Indovinata", vietata: mimi() ? "✋ Ha parlato" : "✋ Vietata", passo: mimi() ? "↷ Passato" : "↷ Passata", nulla: "— Non conta" };
       mostra("riepilogo", `
         <h1 class="scaduto">Tempo!</h1>
         <p class="totale" style="--c:${COLORI[i]}">${esc(g.squadre[i].nome)}: <b>${delta[i] > 0 ? "+" : ""}${delta[i]}</b></p>
@@ -278,6 +319,15 @@
 
   // ---------- mazzo ----------
   function pesca() {
+    if (mimi()) {
+      const pool = notizie.titoli.map(t => ({ id: "t:" + t.titolo, parola: t.titolo, fonte: t.fonte, vietate: [] }));
+      let libere = pool.filter(c => !viste.has(c.id));
+      if (!libere.length) { pool.forEach(c => viste.delete(c.id)); libere = pool; }
+      const carta = E.mescola(libere)[0];
+      viste.add(carta.id);
+      scrivi("viste", [...viste].slice(-3000));
+      return carta;
+    }
     const scelte = partita.opzioni.categorie;
     let pool = tutteLeCarte().filter(c => !scelte || scelte.includes(c.cat));
     if (!pool.length) pool = M.carte;
@@ -385,7 +435,8 @@
       nome: s.nome.trim() || "Squadra " + (i + 1),
       giocatori: s.giocatori.split(",").map(x => x.trim()).filter(Boolean)
     }));
-    partita = E.nuovaPartita(squadre, bozza.opzioni);
+    partita = E.nuovaPartita(squadre, opzioni());
+    partita.gioco = gioco;
     scrivi("partita", partita);
     vai("pronti");
   }
@@ -404,7 +455,7 @@
     continua: () => { schermoAcceso(true); riparti(); },
     annulla: annullaUltima,
     esci: () => chiedi("Tornare al menu?", "I punti restano salvati: il turno in corso andrà rigiocato.", "Torna al menu", () => {
-      clearInterval(tickId); schermoAcceso(false); turno = null; vai("home");
+      clearInterval(tickId); schermoAcceso(false); turno = null; vai("menu");
     }),
     correggi: b => {
       const e = turno.esiti[+b.dataset.i];
@@ -423,6 +474,7 @@
     },
     rivincita: () => {
       partita = E.nuovaPartita(partita.squadre, partita.opzioni);
+      partita.gioco = gioco;
       scrivi("partita", partita); vai("pronti");
     },
     "chiudi-partita": () => { partita = null; scrivi("partita", null); vai("home"); },
@@ -454,16 +506,17 @@
     const b = ev.target.closest("button");
     if (!b || b.disabled) return;
     const d = b.dataset;
+    if (d.gioco) { gioco = d.gioco; if (mimi()) aggiornaTitoli(); return vai("menu"); }
     if (d.vai) return vai(d.vai);
     if (d.esito) return registra(d.esito);
     if (d.az) return AZIONI[d.az](b);
     if (d.pref) {
       pref[d.pref] = !pref[d.pref]; scrivi("pref", pref);
-      SUONI.passo(); vibra(40); return vai("home");
+      SUONI.passo(); vibra(40); return vai("menu");
     }
     if (d.opz) {
       const v = d.val;
-      bozza.opzioni[d.opz] = /^-?\d+$/.test(v) ? +v : v;
+      opzioni()[d.opz] = /^-?\d+$/.test(v) ? +v : v;
     } else if (d.cat) {
       const conCarte = Object.keys(categorie()).filter(id => tutteLeCarte().some(c => c.cat === id));
       const scelte = new Set(bozza.opzioni.categorie || conCarte);
@@ -513,4 +566,5 @@
   });
 
   vai("home");
+  aggiornaTitoli();
 })();

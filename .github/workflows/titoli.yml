@@ -1,0 +1,23 @@
+name: Titoli del giorno
+on:
+  schedule:
+    - cron: "17 5 * * *"   # ogni mattina (ora UTC)
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+jobs:
+  titoli:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/titoli.py
+      - name: Salva e ripubblica
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add titoli.json
+          git diff --cached --quiet && exit 0
+          git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -qm "Titoli del giorno"
+          git push -q
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
