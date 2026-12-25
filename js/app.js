@@ -22,6 +22,17 @@
   const opzioni = () => mimi() ? bozza.opzioniMimi : bozza.opzioni;
   const inCorso = () => partita && partita.vincitore === null && (partita.gioco || "parole") === gioco;
 
+  // ---------- mazzi da mimare ----------
+  const MAZZI_MIMO = { film: ["🎬", "Film"], tv: ["📺", "Programmi TV"], canzoni: ["🎵", "Canzoni"], news: ["🗞️", "Notizie"] };
+  const sceltiMimo = () => bozza.opzioniMimi.mazzi || Object.keys(MAZZI_MIMO);
+  function carteMimo(cat) {
+    if (cat === "news") return notizie.titoli.map(t => ({ id: "t:" + t.titolo, cat, parola: t.titolo, nota: t.fonte, vietate: [] }));
+    return window.MIMO[cat].split(cat === "canzoni" ? ";" : "|").map(r => {
+      const [parola, nota = ""] = r.split("|");
+      return { id: cat + ":" + parola, cat, parola, nota, vietate: [] };
+    });
+  }
+
   // ---------- titoli del giorno ----------
   let notizie = leggi("titoli", window.TITOLI || { data: "", titoli: [] });
   if (window.TITOLI && window.TITOLI.data > notizie.data) notizie = window.TITOLI;
@@ -110,7 +121,7 @@
         <img class="marchio" src="icons/bollo.png" alt="E-Way" width="240" height="217">
         <p class="motto">A che gioco giochiamo?</p>
         <button class="scelta parole" data-gioco="parole"><span>🤐</span><b>Non Dirlo!</b><small>Indovina senza le parole vietate</small></button>
-        <button class="scelta mimi" data-gioco="mimi"><span>🎭</span><b>Act the News!</b><small>Mima un titolo del giorno</small></button>`);
+        <button class="scelta mimi" data-gioco="mimi"><span>🎭</span><b>Act It Out!</b><small>Mima film, TV, canzoni e notizie</small></button>`);
     },
 
     menu() {
@@ -118,8 +129,8 @@
         <button class="btn chiaro indietro" data-vai="home">← Cambia gioco</button>
         <img class="marchio" src="icons/bollo.png" alt="E-Way" width="240" height="217">
         ${mimi()
-          ? `<div class="logo" aria-label="Act the News!"><span class="l1">ACT THE</span><span class="l2">NEWS!</span></div>
-             <p class="motto">Mima il titolo del giorno. Vietato parlare.</p>`
+          ? `<div class="logo" aria-label="Act It Out!"><span class="l1">ACT IT</span><span class="l2">OUT!</span></div>
+             <p class="motto">Mima il titolo. Vietato parlare.</p>`
           : `<div class="logo" aria-label="Non Dirlo!"><span class="l1">NON</span><span class="l2">DIRLO!</span><span class="censura" aria-hidden="true"></span></div>
              <p class="motto">Fai indovinare la parola senza pronunciare quelle proibite.</p>`}
         <nav class="menu">
@@ -132,7 +143,7 @@
           <button data-pref="audio" aria-pressed="${pref.audio}">${pref.audio ? "🔊" : "🔇"} Suoni</button>
           <button data-pref="vibra" aria-pressed="${pref.vibra}">${pref.vibra ? "📳" : "📴"} Vibrazione</button>
         </div>
-        <p class="nota">${mimi() ? `${notizie.titoli.length} titoli del ${dataTitoli()}` : `${tutteLeCarte().length} carte`} · 2–4 squadre · un solo telefono</p>`);
+        <p class="nota">${mimi() ? `${Object.keys(MAZZI_MIMO).reduce((n, id) => n + carteMimo(id).length, 0)} titoli` : `${tutteLeCarte().length} carte`} · 2–4 squadre · un solo telefono</p>`);
     },
 
     regole() {
@@ -141,7 +152,7 @@
           <li>Dividetevi in squadre (da 2 a 4).</li>
           <li>A turno una persona <b>mima</b> il titolo sullo schermo; la sua squadra prova a indovinarlo.</li>
           <li><b>Vietato</b> parlare, fare versi, scrivere o indicare oggetti con il nome che serve.</li>
-          <li><b>Indovinato</b> vale quando la squadra dice protagonisti e fatto principale: non serve la frase esatta.</li>
+          <li><b>Indovinato</b>: per film, programmi e canzoni serve il titolo; per le notizie basta il senso. L'interprete è un aiuto solo per chi mima.</li>
           <li>Gli avversari controllano e, se il mimo parla, premono <b>Ha parlato!</b></li>
           <li><b>Passa</b> cambia titolo, con un limite per turno.</li>
         </ol>
@@ -192,12 +203,14 @@
         (o.fine === "turni"
           ? gruppo("turni", "Turni per squadra", [[2, "2"], [3, "3"], [4, "4"], [6, "6"], [8, "8"]])
           : gruppo("punti", "Traguardo", [[10, "10"], [15, "15"], [25, "25"], [40, "40"], [60, "60"]])) + `
-        ${mimi() ? `<p class="nota">${notizie.titoli.length} titoli del ${dataTitoli()} da ${esc([...new Set(notizie.titoli.map(t => t.fonte))].join(", "))}.</p>` : `<fieldset class="opzione"><legend>Mazzi</legend><div class="mazzi">
+        ${mimi() ? `<fieldset class="opzione"><legend>Mazzi</legend><div class="mazzi">
+          ${Object.entries(MAZZI_MIMO).map(([id, [icona, nome]]) => `<button data-mimo="${id}" aria-pressed="${sceltiMimo().includes(id)}"><span>${icona}</span>${nome}<small>${carteMimo(id).length}</small></button>`).join("")}
+        </div></fieldset><p class="nota">Notizie aggiornate al ${dataTitoli()}.</p>` : `<fieldset class="opzione"><legend>Mazzi</legend><div class="mazzi">
           ${Object.entries(cats).map(([id, c]) => `
             <button data-cat="${id}" aria-pressed="${scelte.includes(id) && conta(id) > 0}" ${conta(id) ? "" : "disabled"}>
               <span>${c.icona}</span>${c.nome}<small>${conta(id)}</small></button>`).join("")}
         </div></fieldset>`}
-        <button class="btn rosso grande" data-az="inizia" ${mimi() && !notizie.titoli.length ? "disabled" : ""}>Inizia la partita</button>`);
+        <button class="btn rosso grande" data-az="inizia">Inizia la partita</button>`);
     },
 
     carte() {
@@ -253,7 +266,7 @@
         </header>
         <article class="carta" key="${turno.n}">
           ${mimi()
-            ? `<div class="bersaglio"><small>🗞️ ${esc(c.fonte)}</small></div><div class="titolone"><h2>${esc(c.parola)}</h2></div>`
+            ? `<div class="bersaglio"><small>${MAZZI_MIMO[c.cat][0]} ${MAZZI_MIMO[c.cat][1]}</small></div><div class="titolone"><div><h2>${esc(c.parola)}</h2>${c.nota ? `<p>${esc(c.nota)}</p>` : ""}</div></div>`
             : `<div class="bersaglio"><small>${categorie()[c.cat].icona} ${categorie()[c.cat].nome}</small><h2>${esc(c.parola)}</h2></div>
           <ul>${c.vietate.map(v => `<li>${esc(v)}</li>`).join("")}</ul>`}
         </article>
@@ -320,7 +333,10 @@
   // ---------- mazzo ----------
   function pesca() {
     if (mimi()) {
-      const pool = notizie.titoli.map(t => ({ id: "t:" + t.titolo, parola: t.titolo, fonte: t.fonte, vietate: [] }));
+      const scelti = partita.opzioni.mazzi || Object.keys(MAZZI_MIMO);
+      let mazzi = scelti.map(carteMimo).filter(m => m.length);
+      if (!mazzi.length) mazzi = [carteMimo("film")];
+      const pool = E.mescola(mazzi)[0];
       let libere = pool.filter(c => !viste.has(c.id));
       if (!libere.length) { pool.forEach(c => viste.delete(c.id)); libere = pool; }
       const carta = E.mescola(libere)[0];
@@ -523,6 +539,11 @@
       scelte.has(d.cat) ? scelte.delete(d.cat) : scelte.add(d.cat);
       if (![...scelte].some(id => conCarte.includes(id))) return; // almeno un mazzo
       bozza.opzioni.categorie = [...scelte];
+    } else if (d.mimo) {
+      const scelti = new Set(sceltiMimo());
+      scelti.has(d.mimo) ? scelti.delete(d.mimo) : scelti.add(d.mimo);
+      if (!scelti.size) return;
+      bozza.opzioniMimi.mazzi = [...scelti];
     } else return;
     scrivi("bozza", bozza);
     const y = window.scrollY;

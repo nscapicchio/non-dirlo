@@ -1,7 +1,7 @@
 // Gioco disponibile offline. Cambia VERSIONE quando modifichi i file.
-const VERSIONE = "nondirlo-v6";
+const VERSIONE = "nondirlo-v7";
 const FILE = [
-  "./", "index.html", "css/style.css", "js/cards.js", "js/engine.js", "js/app.js",
+  "./", "index.html", "css/style.css", "js/cards.js", "js/mimo.js", "js/engine.js", "js/app.js",
   "manifest.webmanifest", "titoli.json", "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png", "icons/bollo.png"
 ];
 

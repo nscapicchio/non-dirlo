@@ -263,3 +263,6 @@ body {
 .indietro { align-self: flex-start; padding: 8px 14px; font-size: .95rem; }
 .titolone { flex: 1; min-height: 0; overflow: auto; display: flex; padding: 20px; text-align: center; }
 .titolone h2 { margin: auto; font-size: clamp(1.5rem, 7vw, 2.2rem); line-height: 1.2; }
+
+.titolone > div { margin: auto; }
+.titolone p { margin-top: 10px; opacity: .65; }

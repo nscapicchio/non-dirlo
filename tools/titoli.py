@@ -85,7 +85,7 @@ def senza_nomi(t):
 
 
 def adatto(t):
-    return 25 <= len(t) <= 95 and "?" not in t and "|" not in t and "%20" not in t and not re.search(r"\b\d+-\d+\b", t) and "€" not in t and not FILTRO.search(t)
+    return 12 <= len(t) <= 45 and 3 <= len(t.split()) <= 7 and "?" not in t and "|" not in t and "%20" not in t and not re.search(r"\b\d+-\d+\b", t) and "€" not in t and not FILTRO.search(t)
 
 
 MESI = dict(zip("gen feb mar apr mag giu lug ago set ott nov dic".split(),
@@ -96,6 +96,13 @@ def data_rss(s):
     """Sky scrive le date in italiano ("mar, 22 dic 2026 ..."): traduce il mese."""
     s = (s or "").split(",", 1)[-1].strip()
     return parsedate_to_datetime(re.sub(r"(?<=\d )[a-z]{3}(?= )", lambda m: MESI.get(m[0], m[0]), s))
+
+
+def accorcia(t):
+    """Se il titolo è lungo tiene la prima parte, fino a due punti, virgola o trattino."""
+    if len(t) <= 45 and len(t.split()) <= 7:
+        return t
+    return re.split(r"\s*[:,;(]\s+|\s+[-–—]\s+|[.!]\s+", t, maxsplit=1)[0].strip(' "«»“”')
 
 
 def leggi(fonte, url, limite):
@@ -118,6 +125,7 @@ def leggi(fonte, url, limite):
                 continue
         except (TypeError, ValueError):
             continue
+        t = accorcia(t)
         if adatto(t):
             out.append({"titolo": t, "fonte": fonte})
     return out
