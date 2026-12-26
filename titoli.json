@@ -1,5 +1,5 @@
 {
-"data": "2026-12-25",
+"data": "2026-12-26",
 "titoli": [
 {
 "titolo": "La magia di una notte",
@@ -26,27 +26,7 @@
 "fonte": "Sky TG24"
 },
 {
-"titolo": "Cibi e bevande al gusto di nostalgia",
-"fonte": "Sky TG24"
-},
-{
-"titolo": "Due cuori e uno chalet",
-"fonte": "Sky TG24"
-},
-{
-"titolo": "Migliori allenatori liberi sul mercato",
-"fonte": "Sky Sport"
-},
-{
-"titolo": "'Più di una promessa",
-"fonte": "Sky Sport"
-},
-{
-"titolo": "Calciomercato 2027, le news del 24 dicembre",
-"fonte": "Sky Sport"
-},
-{
-"titolo": "Non sono dove ti aspetti",
+"titolo": "Calciomercato 2027, le news del 25 dicembre",
 "fonte": "Sky Sport"
 },
 {
@@ -58,19 +38,11 @@
 "fonte": "la Repubblica"
 },
 {
-"titolo": "Altro che divo macho",
-"fonte": "la Repubblica"
-},
-{
-"titolo": "Atleti russi e bielorussi",
-"fonte": "Corriere della Sera"
-},
-{
 "titolo": "Mare (e caldo)",
 "fonte": "Corriere della Sera"
 },
 {
-"titolo": "Lazio memorabile per un'ora",
+"titolo": "Cinema e basket si incontrano",
 "fonte": "Corriere della Sera"
 },
 {
@@ -82,20 +54,16 @@
 "fonte": "il Centro"
 },
 {
-"titolo": "Treni turistici fermi",
-"fonte": "il Centro"
-},
-{
 "titolo": "Stop a nuovi vigneti",
-"fonte": "il Centro"
-},
-{
-"titolo": "Treni turistici fermi da due anni",
 "fonte": "il Centro"
 },
 {
 "titolo": "La «street art» in chiesa",
 "fonte": "il Centro"
+},
+{
+"titolo": "Tra carattere e crescita sul campo",
+"fonte": "La Gazzetta dello Sport"
 },
 {
 "titolo": "Capitale italiana cultura",
@@ -110,8 +78,8 @@
 "fonte": "ANSA"
 },
 {
-"titolo": "L’impatto della cultura sulle città: i libri",
-"fonte": "Sky TG24"
+"titolo": "Olio lampante spacciato come extravergine",
+"fonte": "ANSA"
 },
 {
 "titolo": "Panettoni e pandori",
@@ -123,6 +91,10 @@
 },
 {
 "titolo": "Consumi a tavola",
+"fonte": "Sky TG24"
+},
+{
+"titolo": "Il perfetto scatto natalizio",
 "fonte": "Sky TG24"
 },
 {
@@ -142,27 +114,11 @@
 "fonte": "Sky TG24"
 },
 {
-"titolo": "Il club dell'1 per cento",
+"titolo": "La campagna dell’anno che verrà",
 "fonte": "Sky TG24"
 },
 {
-"titolo": "Dalla memoria al linguaggio",
-"fonte": "Sky TG24"
-},
-{
-"titolo": "I segreti delle perle più famose",
-"fonte": "la Repubblica"
-},
-{
-"titolo": "La lumaca sfuggita all’estinzione",
-"fonte": "la Repubblica"
-},
-{
-"titolo": "Il meglio del 2026",
-"fonte": "la Repubblica"
-},
-{
-"titolo": "Un anno per stare meglio",
+"titolo": "Tra quanti e supercalcolo",
 "fonte": "la Repubblica"
 },
 {
@@ -170,11 +126,31 @@
 "fonte": "la Repubblica"
 },
 {
-"titolo": "Oltre 140 prodotti catalogati",
+"titolo": "Un anno per stare meglio",
 "fonte": "la Repubblica"
 },
 {
-"titolo": "La perfetta macchina da propaganda",
+"titolo": "Fondi europei di coesione",
+"fonte": "la Repubblica"
+},
+{
+"titolo": "Il meglio del 2026",
+"fonte": "la Repubblica"
+},
+{
+"titolo": "La lumaca sfuggita all’estinzione",
+"fonte": "la Repubblica"
+},
+{
+"titolo": "Sintomi dell’ipotiroidismo e familiarità",
+"fonte": "la Repubblica"
+},
+{
+"titolo": "I piatti delle tradizioni natalizie regionali",
+"fonte": "la Repubblica"
+},
+{
+"titolo": "Sapere riconoscere le emozioni",
 "fonte": "la Repubblica"
 },
 {
@@ -194,7 +170,15 @@
 "fonte": "la Repubblica"
 },
 {
-"titolo": "I piatti delle tradizioni natalizie regionali",
+"titolo": "Il panettone del tredicenne",
+"fonte": "la Repubblica"
+},
+{
+"titolo": "Gusto e scienza",
+"fonte": "la Repubblica"
+},
+{
+"titolo": "La fine dell’anno",
 "fonte": "la Repubblica"
 },
 {
@@ -234,10 +218,6 @@
 "fonte": "la Repubblica"
 },
 {
-"titolo": "Se il viaggio diventa la meta",
-"fonte": "la Repubblica"
-},
-{
 "titolo": "L’universitario beffa il caro-voli",
 "fonte": "la Repubblica"
 },
@@ -254,19 +234,19 @@
 "fonte": "la Repubblica"
 },
 {
-"titolo": "Allerta arancione per i fiumi",
-"fonte": "la Repubblica"
-},
-{
-"titolo": "Niente farmaci e scuole chiuse",
-"fonte": "la Repubblica"
-},
-{
 "titolo": "Festività austere con pochi acquisti",
 "fonte": "la Repubblica"
 },
 {
 "titolo": "Resta schiacciato sotto il trattore",
+"fonte": "la Repubblica"
+},
+{
+"titolo": "Ponti e feste",
+"fonte": "la Repubblica"
+},
+{
+"titolo": "Un romanzo sotto l’albero",
 "fonte": "la Repubblica"
 },
 {
@@ -282,23 +262,19 @@
 "fonte": "la Repubblica"
 },
 {
-"titolo": "Libri da leggere",
-"fonte": "la Repubblica"
-},
-{
 "titolo": "Il rombo del motore",
 "fonte": "la Repubblica"
 },
 {
-"titolo": "Ponti e feste",
+"titolo": "Dal centro storico agli outlet",
+"fonte": "la Repubblica"
+},
+{
+"titolo": "Faccia a faccia",
 "fonte": "la Repubblica"
 },
 {
 "titolo": "Le feste della città solidale",
-"fonte": "la Repubblica"
-},
-{
-"titolo": "Dal centro storico agli outlet",
 "fonte": "la Repubblica"
 },
 {
@@ -314,7 +290,27 @@
 "fonte": "la Repubblica"
 },
 {
+"titolo": "Profilo di giuliag",
+"fonte": "la Repubblica"
+},
+{
 "titolo": "Alla milanese e col tartufo",
+"fonte": "la Repubblica"
+},
+{
+"titolo": "Profilo di mattia2011.30",
+"fonte": "la Repubblica"
+},
+{
+"titolo": "Profilo di aalesky",
+"fonte": "la Repubblica"
+},
+{
+"titolo": "Profilo di miaa",
+"fonte": "la Repubblica"
+},
+{
+"titolo": "Profilo di flower_4080",
 "fonte": "la Repubblica"
 },
 {
@@ -334,47 +330,11 @@
 "fonte": "Corriere della Sera"
 },
 {
-"titolo": "Rifugi e bivacchi in alta quota",
+"titolo": "A cena sulla neve",
 "fonte": "Corriere della Sera"
 },
 {
-"titolo": "Un'offesa grave arrecata intenzionalmente",
-"fonte": "Corriere della Sera"
-},
-{
-"titolo": "In cucina bisogna imparare a ragionare meglio",
-"fonte": "Corriere della Sera"
-},
-{
-"titolo": "In cucina niente gay e comunisti",
-"fonte": "Corriere della Sera"
-},
-{
-"titolo": "L'ultima trovata del camping",
-"fonte": "Corriere della Sera"
-},
-{
-"titolo": "Isola cucina in muratura",
-"fonte": "Corriere della Sera"
-},
-{
-"titolo": "Il gommone poteva essere visto dai radar",
-"fonte": "Corriere della Sera"
-},
-{
-"titolo": "Battuto di fassona o guanciale brasato",
-"fonte": "Corriere della Sera"
-},
-{
-"titolo": "L'accordo nel centrosinistra",
-"fonte": "Corriere della Sera"
-},
-{
-"titolo": "Torta di mele",
-"fonte": "Corriere della Sera"
-},
-{
-"titolo": "La luce artificiale non è salutare",
+"titolo": "Ponti del 2027",
 "fonte": "Corriere della Sera"
 },
 {
@@ -382,15 +342,15 @@
 "fonte": "Corriere della Sera"
 },
 {
-"titolo": "Con le ciaspole tra boschi",
-"fonte": "Corriere della Sera"
-},
-{
 "titolo": "Neve in montagna",
 "fonte": "Corriere della Sera"
 },
 {
-"titolo": "Ponti del 2027",
+"titolo": "Scopri la prossima gallery",
+"fonte": "Corriere della Sera"
+},
+{
+"titolo": "Con le ciaspole tra boschi",
 "fonte": "Corriere della Sera"
 },
 {
@@ -402,11 +362,7 @@
 "fonte": "Corriere della Sera"
 },
 {
-"titolo": "In montagna con i bambini",
-"fonte": "Corriere della Sera"
-},
-{
-"titolo": "Per chi viaggia in auto",
+"titolo": "Le carissime vacanze sulle montagne lombarde",
 "fonte": "Corriere della Sera"
 },
 {
@@ -418,35 +374,11 @@
 "fonte": "Corriere della Sera"
 },
 {
-"titolo": "Mani, piedi e orecchie al caldo",
-"fonte": "Corriere della Sera"
-},
-{
-"titolo": "Scarpe a prova di neve",
-"fonte": "Corriere della Sera"
-},
-{
 "titolo": "Uno zaino per la giornata",
 "fonte": "Corriere della Sera"
 },
 {
-"titolo": "I piccoli accessori da non dimenticare",
-"fonte": "Corriere della Sera"
-},
-{
-"titolo": "Per chi vuole fare una ciaspolata",
-"fonte": "Corriere della Sera"
-},
-{
-"titolo": "La checklist da salvare",
-"fonte": "Corriere della Sera"
-},
-{
 "titolo": "Scopri un’altra gallery",
-"fonte": "Corriere della Sera"
-},
-{
-"titolo": "Le carissime vacanze sulle montagne lombarde",
 "fonte": "Corriere della Sera"
 },
 {
@@ -466,6 +398,22 @@
 "fonte": "Corriere della Sera"
 },
 {
+"titolo": "Il più furbo",
+"fonte": "Corriere della Sera"
+},
+{
+"titolo": "Mio! Mio! Mio!",
+"fonte": "Corriere della Sera"
+},
+{
+"titolo": "Una zuppa di sasso",
+"fonte": "Corriere della Sera"
+},
+{
+"titolo": "Il principe tigre",
+"fonte": "Corriere della Sera"
+},
+{
 "titolo": "Cosa fare nel weekend",
 "fonte": "Corriere della Sera"
 },
@@ -478,11 +426,11 @@
 "fonte": "Corriere della Sera"
 },
 {
-"titolo": "Sanità e università",
+"titolo": "Mal di gola nei bambini",
 "fonte": "Corriere della Sera"
 },
 {
-"titolo": "Scuola e inverno demografico",
+"titolo": "Sanità e università",
 "fonte": "Corriere della Sera"
 },
 {
@@ -494,31 +442,11 @@
 "fonte": "Corriere della Sera"
 },
 {
-"titolo": "Bologna capitale dei laureati",
-"fonte": "Corriere della Sera"
-},
-{
 "titolo": "Primo soccorso a scuola",
 "fonte": "Corriere della Sera"
 },
 {
-"titolo": "Uso personale delle auto blu",
-"fonte": "il Centro"
-},
-{
-"titolo": "Il cane della salvezza diventa sognatore",
-"fonte": "Corriere dello Sport"
-},
-{
-"titolo": "Lazio da sogno",
-"fonte": "Corriere dello Sport"
-},
-{
 "titolo": "Dai calciatori ai tennisti e i piloti",
-"fonte": "Corriere dello Sport"
-},
-{
-"titolo": "Napoli scatenato sul mercato",
 "fonte": "Corriere dello Sport"
 },
 {
@@ -546,11 +474,11 @@
 "fonte": "Corriere dello Sport"
 },
 {
-"titolo": "Lazio in forma straripante",
-"fonte": "Corriere dello Sport"
+"titolo": "Animali di nessuno",
+"fonte": "Il Sole 24 Ore"
 },
 {
-"titolo": "Animali di nessuno",
+"titolo": "Pesca di frodo",
 "fonte": "Il Sole 24 Ore"
 },
 {
@@ -558,11 +486,7 @@
 "fonte": "Il Sole 24 Ore"
 },
 {
-"titolo": "I film natalizi imperdibili",
-"fonte": "Il Sole 24 Ore"
-},
-{
-"titolo": "Sci: tutto parte dai piedi",
+"titolo": "Ricci di mare",
 "fonte": "Il Sole 24 Ore"
 },
 {
@@ -570,11 +494,11 @@
 "fonte": "Il Sole 24 Ore"
 },
 {
-"titolo": "L’arte di celebrare la bellezza",
+"titolo": "Conto alla rovescia",
 "fonte": "Il Sole 24 Ore"
 },
 {
-"titolo": "Conto alla rovescia",
+"titolo": "L’arte di celebrare la bellezza",
 "fonte": "Il Sole 24 Ore"
 },
 {
@@ -606,15 +530,15 @@
 "fonte": "Il Sole 24 Ore"
 },
 {
+"titolo": "giorgio cimbrico arriva, le ultime notizie",
+"fonte": "Il Sole 24 Ore"
+},
+{
 "titolo": "Meno comandi e più intelligenza",
 "fonte": "Il Sole 24 Ore"
 },
 {
-"titolo": "La montagna che cura",
-"fonte": "Il Sole 24 Ore"
-},
-{
-"titolo": "Esodo delle feste",
+"titolo": "Cultura, a dicembre crescono i consumi",
 "fonte": "Il Sole 24 Ore"
 },
 {
@@ -626,7 +550,11 @@
 "fonte": "Il Sole 24 Ore"
 },
 {
-"titolo": "Attacchi russi contro città ucraine",
+"titolo": "I mercati a metà seduta",
+"fonte": "Il Sole 24 Ore"
+},
+{
+"titolo": "La trappola della complicazione",
 "fonte": "Il Sole 24 Ore"
 },
 {
@@ -638,15 +566,7 @@
 "fonte": "Il Sole 24 Ore"
 },
 {
-"titolo": "Tre consigli per ripensare il lavoro",
-"fonte": "Il Sole 24 Ore"
-},
-{
 "titolo": "Iscrizioni alle superiori",
-"fonte": "Il Sole 24 Ore"
-},
-{
-"titolo": "Inverno record per le bollette",
 "fonte": "Il Sole 24 Ore"
 },
 {
@@ -655,6 +575,14 @@
 },
 {
 "titolo": "Nove anni di stipendi pubblici",
+"fonte": "Il Sole 24 Ore"
+},
+{
+"titolo": "Le competenze per ripensare il lavoro",
+"fonte": "Il Sole 24 Ore"
+},
+{
+"titolo": "L'azzurro è il regalo che ci unisce",
 "fonte": "Il Sole 24 Ore"
 }
 ]
