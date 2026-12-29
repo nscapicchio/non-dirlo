@@ -1,5 +1,5 @@
 {
-"data": "2026-12-28",
+"data": "2026-12-29",
 "titoli": [
 {
 "titolo": "Le 15 serie tv migliori del 2026",
@@ -26,12 +26,20 @@
 "fonte": "Sky TG24"
 },
 {
-"titolo": "Coppa del mondo di sci",
+"titolo": "I giocatori ritirati nel 2026",
 "fonte": "Sky Sport"
 },
 {
-"titolo": "Coppa del mondo di sci maschile 2026/2027",
+"titolo": "Un anno di sport",
 "fonte": "Sky Sport"
+},
+{
+"titolo": "La brava moglie",
+"fonte": "la Repubblica"
+},
+{
+"titolo": "Il lunedì del cinema",
+"fonte": "la Repubblica"
 },
 {
 "titolo": "Cinema, c’è vita nello schermo",
@@ -42,32 +50,44 @@
 "fonte": "la Repubblica"
 },
 {
-"titolo": "Il canzoniere italiano",
-"fonte": "la Repubblica"
-},
-{
-"titolo": "Il calcio del 2026 in musica",
-"fonte": "Corriere della Sera"
-},
-{
-"titolo": "Identità e forza fisica",
-"fonte": "il Centro"
-},
-{
-"titolo": "Una giustizia troppo lenta",
-"fonte": "il Centro"
-},
-{
 "titolo": "Famiglia nel bosco",
 "fonte": "il Centro"
 },
 {
-"titolo": "Doppio femminicidio: «C’è la premeditazione»",
-"fonte": "il Centro"
+"titolo": "Alto a sinistra o falso nove",
+"fonte": "La Gazzetta dello Sport"
 },
 {
-"titolo": "Medici senza età",
-"fonte": "il Centro"
+"titolo": "Un sogno lungo 20 anni",
+"fonte": "La Gazzetta dello Sport"
+},
+{
+"titolo": "Dal calcio alla pallavolo",
+"fonte": "La Gazzetta dello Sport"
+},
+{
+"titolo": "A seguito di revisione",
+"fonte": "Corriere dello Sport"
+},
+{
+"titolo": "Come indossare l’arcobaleno",
+"fonte": "Il Sole 24 Ore"
+},
+{
+"titolo": "L’oggetto più prezioso del mondo",
+"fonte": "Il Sole 24 Ore"
+},
+{
+"titolo": "L’emozione, irripetibile, della prima volta",
+"fonte": "Il Sole 24 Ore"
+},
+{
+"titolo": "Da pozzi domestici a simbolo di status",
+"fonte": "ANSA"
+},
+{
+"titolo": "Dialogo tra parola e immagine",
+"fonte": "ANSA"
 },
 {
 "titolo": "Per le feste",
@@ -86,7 +106,7 @@
 "fonte": "Sky TG24"
 },
 {
-"titolo": "Panettone o pandoro",
+"titolo": "Notizie e fatti di cronaca 2026",
 "fonte": "Sky TG24"
 },
 {
@@ -98,7 +118,7 @@
 "fonte": "Sky TG24"
 },
 {
-"titolo": "Festività e ponti del 2027",
+"titolo": "L’anno della slopaganda",
 "fonte": "Sky TG24"
 },
 {
@@ -106,55 +126,15 @@
 "fonte": "Sky TG24"
 },
 {
+"titolo": "Aumenti sigarette e tabacco",
+"fonte": "Sky TG24"
+},
+{
 "titolo": "La campagna dell’anno che verrà",
 "fonte": "Sky TG24"
 },
 {
-"titolo": "Iscrizioni scuola 2027/2028",
-"fonte": "Sky TG24"
-},
-{
-"titolo": "Il club dell'1 per cento",
-"fonte": "Sky TG24"
-},
-{
-"titolo": "Registro nazionale orfani di femminicidio",
-"fonte": "Sky TG24"
-},
-{
-"titolo": "Il meglio del 2026",
-"fonte": "la Repubblica"
-},
-{
-"titolo": "Tutto a posto",
-"fonte": "la Repubblica"
-},
-{
-"titolo": "La lumaca sfuggita all’estinzione",
-"fonte": "la Repubblica"
-},
-{
-"titolo": "Sintomi dell’ipotiroidismo e familiarità",
-"fonte": "la Repubblica"
-},
-{
-"titolo": "L’anno che verrà: nuove visioni in cucina",
-"fonte": "la Repubblica"
-},
-{
-"titolo": "Le ragazze spaziali",
-"fonte": "la Repubblica"
-},
-{
-"titolo": "La perfetta macchina da propaganda",
-"fonte": "la Repubblica"
-},
-{
-"titolo": "Fondi europei di coesione",
-"fonte": "la Repubblica"
-},
-{
-"titolo": "Umanità da follower",
+"titolo": "Botti di fine anno",
 "fonte": "la Repubblica"
 },
 {
@@ -162,19 +142,7 @@
 "fonte": "la Repubblica"
 },
 {
-"titolo": "Dormire in cantina",
-"fonte": "la Repubblica"
-},
-{
-"titolo": "I piatti delle tradizioni natalizie regionali",
-"fonte": "la Repubblica"
-},
-{
 "titolo": "5 consigli per proteggere casa dagli hacker",
-"fonte": "la Repubblica"
-},
-{
-"titolo": "Dopo il lavoro",
 "fonte": "la Repubblica"
 },
 {
@@ -182,7 +150,11 @@
 "fonte": "la Repubblica"
 },
 {
-"titolo": "Un anno per stare meglio",
+"titolo": "L’anno che verrà: nuove visioni in cucina",
+"fonte": "la Repubblica"
+},
+{
+"titolo": "Ok alla cannabis terapeutica",
 "fonte": "la Repubblica"
 },
 {
@@ -190,59 +162,31 @@
 "fonte": "la Repubblica"
 },
 {
-"titolo": "Un antropologo in cucina",
+"titolo": "La lumaca sfuggita all’estinzione",
 "fonte": "la Repubblica"
 },
 {
-"titolo": "Quando il cibo incontra il cinema",
+"titolo": "Ti chiamano e riattaccano subito",
 "fonte": "la Repubblica"
 },
 {
-"titolo": "Gusto e scienza",
+"titolo": "Alba capitale dell’arte contemporanea",
 "fonte": "la Repubblica"
 },
 {
-"titolo": "Dalla cucina agli addobbi",
+"titolo": "Caldo anomalo in quota",
 "fonte": "la Repubblica"
 },
 {
-"titolo": "Il droghiere di una volta",
+"titolo": "Un sorriso nelle vite degli altri",
 "fonte": "la Repubblica"
 },
 {
-"titolo": "Il panettone del tredicenne",
+"titolo": "At the home of… All episodes",
 "fonte": "la Repubblica"
 },
 {
-"titolo": "Troppi piatti in tavola",
-"fonte": "la Repubblica"
-},
-{
-"titolo": "Un po’ tavola calda",
-"fonte": "la Repubblica"
-},
-{
-"titolo": "La fine dell’anno",
-"fonte": "la Repubblica"
-},
-{
-"titolo": "Vietato ai minorati",
-"fonte": "la Repubblica"
-},
-{
-"titolo": "Il suono degli affetti nelle feste",
-"fonte": "la Repubblica"
-},
-{
-"titolo": "L’ultima corsa al panettone",
-"fonte": "la Repubblica"
-},
-{
-"titolo": "Bimbo di 10 anni chiama il 112",
-"fonte": "la Repubblica"
-},
-{
-"titolo": "Nel 2027 il piacere del villaggio",
+"titolo": "Vacanze fuori stagioni",
 "fonte": "la Repubblica"
 },
 {
@@ -250,19 +194,7 @@
 "fonte": "la Repubblica"
 },
 {
-"titolo": "il piacere del viaggio",
-"fonte": "la Repubblica"
-},
-{
-"titolo": "L’universitario beffa il caro-voli",
-"fonte": "la Repubblica"
-},
-{
 "titolo": "L’inattesa importanza del buio",
-"fonte": "la Repubblica"
-},
-{
-"titolo": "Ponti e feste",
 "fonte": "la Repubblica"
 },
 {
@@ -278,11 +210,19 @@
 "fonte": "la Repubblica"
 },
 {
+"titolo": "Case: i prezzi potrebbero scendere",
+"fonte": "la Repubblica"
+},
+{
+"titolo": "Quelle menti geniali",
+"fonte": "la Repubblica"
+},
+{
 "titolo": "Un romanzo sotto l’albero",
 "fonte": "la Repubblica"
 },
 {
-"titolo": "La tredicesima fantasma dei romani",
+"titolo": "La fine dell’anno",
 "fonte": "la Repubblica"
 },
 {
@@ -290,7 +230,19 @@
 "fonte": "la Repubblica"
 },
 {
+"titolo": "Il suono degli affetti nelle feste",
+"fonte": "la Repubblica"
+},
+{
+"titolo": "Battaglia dei bambolotti",
+"fonte": "la Repubblica"
+},
+{
 "titolo": "Bambini senza famiglia",
+"fonte": "la Repubblica"
+},
+{
+"titolo": "Profilo di astrox_1713",
 "fonte": "la Repubblica"
 },
 {
@@ -306,7 +258,7 @@
 "fonte": "la Repubblica"
 },
 {
-"titolo": "Alla milanese e col tartufo",
+"titolo": "Profilo di giuliag",
 "fonte": "la Repubblica"
 },
 {
@@ -314,7 +266,15 @@
 "fonte": "la Repubblica"
 },
 {
+"titolo": "Il canzoniere italiano",
+"fonte": "la Repubblica"
+},
+{
 "titolo": "Feste con influenza",
+"fonte": "la Repubblica"
+},
+{
+"titolo": "Leader mondiali, chi guiderà il futuro",
 "fonte": "la Repubblica"
 },
 {
@@ -346,31 +306,11 @@
 "fonte": "Corriere della Sera"
 },
 {
-"titolo": "Un'offesa grave arrecata intenzionalmente",
-"fonte": "Corriere della Sera"
-},
-{
-"titolo": "Cuore e pressione",
-"fonte": "Corriere della Sera"
-},
-{
 "titolo": "Questi chef hanno mollato tutto",
 "fonte": "Corriere della Sera"
 },
 {
-"titolo": "In cucina bisogna imparare a ragionare meglio",
-"fonte": "Corriere della Sera"
-},
-{
-"titolo": "Battuto di fassona o guanciale brasato",
-"fonte": "Corriere della Sera"
-},
-{
-"titolo": "Isola cucina in muratura",
-"fonte": "Corriere della Sera"
-},
-{
-"titolo": "L'accordo nel centrosinistra",
+"titolo": "Allenarsi a casa in 3 minuti",
 "fonte": "Corriere della Sera"
 },
 {
@@ -386,11 +326,19 @@
 "fonte": "Corriere della Sera"
 },
 {
-"titolo": "Neve e caldo record in montagna",
+"titolo": "Tra laghetti alpini e distese di rododendri",
 "fonte": "Corriere della Sera"
 },
 {
-"titolo": "Ponti del 2027",
+"titolo": "Capodanno da quasi tutto esaurito",
+"fonte": "Corriere della Sera"
+},
+{
+"titolo": "Una montagna di libri",
+"fonte": "Corriere della Sera"
+},
+{
+"titolo": "Neve e caldo record in montagna",
 "fonte": "Corriere della Sera"
 },
 {
@@ -402,19 +350,7 @@
 "fonte": "Corriere della Sera"
 },
 {
-"titolo": "Case in montagna",
-"fonte": "Corriere della Sera"
-},
-{
-"titolo": "Tra laghetti alpini e distese di rododendri",
-"fonte": "Corriere della Sera"
-},
-{
-"titolo": "Per chi vuole fare una ciaspolata",
-"fonte": "Corriere della Sera"
-},
-{
-"titolo": "Scopri un’altra gallery",
+"titolo": "Paese di giovani",
 "fonte": "Corriere della Sera"
 },
 {
@@ -430,11 +366,23 @@
 "fonte": "Corriere della Sera"
 },
 {
-"titolo": "Circo in famiglia",
+"titolo": "I balli in strada",
 "fonte": "Corriere della Sera"
 },
 {
-"titolo": "Le migliori valigie per bambini",
+"titolo": "I matrimoni del 2026",
+"fonte": "Corriere della Sera"
+},
+{
+"titolo": "Il deputato ucraino",
+"fonte": "Corriere della Sera"
+},
+{
+"titolo": "Quanti buffoni da «larifari»",
+"fonte": "Corriere della Sera"
+},
+{
+"titolo": "La corsa al baratro",
 "fonte": "Corriere della Sera"
 },
 {
@@ -442,15 +390,15 @@
 "fonte": "Corriere della Sera"
 },
 {
-"titolo": "Creato il motore elettrico più piccolo",
+"titolo": "Chi ci ha lasciato nel 2026",
 "fonte": "Corriere della Sera"
 },
 {
-"titolo": "Attività sportive o università",
-"fonte": "Corriere della Sera"
+"titolo": "Doppio femminicidio: «C’è la premeditazione»",
+"fonte": "il Centro"
 },
 {
-"titolo": "Treni turistici fermi da due anni",
+"titolo": "Manda alla ex una bottiglia di acido",
 "fonte": "il Centro"
 },
 {
@@ -462,11 +410,11 @@
 "fonte": "Corriere dello Sport"
 },
 {
-"titolo": "Dalle festività al nuovo anno",
+"titolo": "Quanto incassano calcio",
 "fonte": "Corriere dello Sport"
 },
 {
-"titolo": "Quanto incassano calcio",
+"titolo": "Dalle festività al nuovo anno",
 "fonte": "Corriere dello Sport"
 },
 {
@@ -486,19 +434,11 @@
 "fonte": "Corriere dello Sport"
 },
 {
-"titolo": "Animali di nessuno",
-"fonte": "Il Sole 24 Ore"
-},
-{
 "titolo": "Pesca di frodo",
 "fonte": "Il Sole 24 Ore"
 },
 {
 "titolo": "Quando non ci saranno più i computer",
-"fonte": "Il Sole 24 Ore"
-},
-{
-"titolo": "Le tribù sono tornate",
 "fonte": "Il Sole 24 Ore"
 },
 {
@@ -510,19 +450,19 @@
 "fonte": "Il Sole 24 Ore"
 },
 {
-"titolo": "Sci: tutto parte dai piedi",
-"fonte": "Il Sole 24 Ore"
-},
-{
-"titolo": "Cosa non mettere sotto l’albero",
-"fonte": "Il Sole 24 Ore"
-},
-{
 "titolo": "frank aquila, le ultime notizie",
 "fonte": "Il Sole 24 Ore"
 },
 {
-"titolo": "domenico pogliotti, le ultime notizie",
+"titolo": "informest, le ultime notizie",
+"fonte": "Il Sole 24 Ore"
+},
+{
+"titolo": "maria chiara pieroni, le ultime notizie",
+"fonte": "Il Sole 24 Ore"
+},
+{
+"titolo": "patrick keating, le ultime notizie",
 "fonte": "Il Sole 24 Ore"
 },
 {
@@ -530,19 +470,23 @@
 "fonte": "Il Sole 24 Ore"
 },
 {
+"titolo": "domenico pogliotti, le ultime notizie",
+"fonte": "Il Sole 24 Ore"
+},
+{
+"titolo": "Cosa non mettere sotto l’albero",
+"fonte": "Il Sole 24 Ore"
+},
+{
 "titolo": "Tornare e poi partire",
 "fonte": "Il Sole 24 Ore"
 },
 {
-"titolo": "Ordine del giorno",
+"titolo": "Il meglio del 2026",
 "fonte": "Il Sole 24 Ore"
 },
 {
-"titolo": "La trappola della complicazione",
-"fonte": "Il Sole 24 Ore"
-},
-{
-"titolo": "Gli italiani e i viaggi",
+"titolo": "Costo del lavoro",
 "fonte": "Il Sole 24 Ore"
 },
 {
@@ -558,35 +502,11 @@
 "fonte": "Il Sole 24 Ore"
 },
 {
-"titolo": "Iscrizioni a scuola",
-"fonte": "Il Sole 24 Ore"
-},
-{
-"titolo": "Pubblicità del gioco e attività autonome",
-"fonte": "Il Sole 24 Ore"
-},
-{
-"titolo": "Iscrizioni alle superiori",
-"fonte": "Il Sole 24 Ore"
-},
-{
-"titolo": "Nove anni di stipendi pubblici",
-"fonte": "Il Sole 24 Ore"
-},
-{
-"titolo": "L'azzurro è il regalo che ci unisce",
+"titolo": "Errore sul rogito",
 "fonte": "Il Sole 24 Ore"
 },
 {
 "titolo": "Campo largo trova l'intesa",
-"fonte": "Il Sole 24 Ore"
-},
-{
-"titolo": "Inverno record per le bollette",
-"fonte": "Il Sole 24 Ore"
-},
-{
-"titolo": "Migranti verso le coste italiane",
 "fonte": "Il Sole 24 Ore"
 }
 ]
