@@ -1,6 +1,14 @@
 {
-"data": "2026-12-29",
+"data": "2026-12-30",
 "titoli": [
+{
+"titolo": "I 20 migliori film del 2026",
+"fonte": "Sky TG24"
+},
+{
+"titolo": "In nome di altri",
+"fonte": "Sky TG24"
+},
 {
 "titolo": "Le 15 serie tv migliori del 2026",
 "fonte": "Sky TG24"
@@ -26,12 +34,12 @@
 "fonte": "Sky TG24"
 },
 {
-"titolo": "I giocatori ritirati nel 2026",
+"titolo": "I talenti azzurri del futuro",
 "fonte": "Sky Sport"
 },
 {
-"titolo": "Un anno di sport",
-"fonte": "Sky Sport"
+"titolo": "Basta arroganza yankee",
+"fonte": "la Repubblica"
 },
 {
 "titolo": "La brava moglie",
@@ -42,32 +50,20 @@
 "fonte": "la Repubblica"
 },
 {
-"titolo": "Cinema, c’è vita nello schermo",
-"fonte": "la Repubblica"
+"titolo": "Quanto vale la racchetta d'oro",
+"fonte": "Corriere della Sera"
 },
 {
-"titolo": "Musica, il concerto è donna",
-"fonte": "la Repubblica"
+"titolo": "Le asportano una massa di 30 chili",
+"fonte": "il Centro"
+},
+{
+"titolo": "Capodanno abruzzese ad alta quota",
+"fonte": "il Centro"
 },
 {
 "titolo": "Famiglia nel bosco",
 "fonte": "il Centro"
-},
-{
-"titolo": "Alto a sinistra o falso nove",
-"fonte": "La Gazzetta dello Sport"
-},
-{
-"titolo": "Un sogno lungo 20 anni",
-"fonte": "La Gazzetta dello Sport"
-},
-{
-"titolo": "Dal calcio alla pallavolo",
-"fonte": "La Gazzetta dello Sport"
-},
-{
-"titolo": "A seguito di revisione",
-"fonte": "Corriere dello Sport"
 },
 {
 "titolo": "Come indossare l’arcobaleno",
@@ -102,15 +98,31 @@
 "fonte": "ANSA"
 },
 {
-"titolo": "Panettoni e pandori",
+"titolo": "Capodanno, una moda di luce e splendore",
+"fonte": "ANSA"
+},
+{
+"titolo": "Ecco 6 idee per festeggiare il 2027",
+"fonte": "ANSA"
+},
+{
+"titolo": "Quali sono i 'ponti' del 2027",
+"fonte": "ANSA"
+},
+{
+"titolo": "'Te la do io la mozzarella'",
+"fonte": "ANSA"
+},
+{
+"titolo": "Dai flipper agli animali",
 "fonte": "Sky TG24"
 },
 {
-"titolo": "Notizie e fatti di cronaca 2026",
+"titolo": "Notizie di cronaca 2026",
 "fonte": "Sky TG24"
 },
 {
-"titolo": "Caldo e nevicate",
+"titolo": "Caldo anomalo e forti nevicate",
 "fonte": "Sky TG24"
 },
 {
@@ -118,15 +130,15 @@
 "fonte": "Sky TG24"
 },
 {
-"titolo": "L’anno della slopaganda",
-"fonte": "Sky TG24"
-},
-{
 "titolo": "Prezzi delle case",
 "fonte": "Sky TG24"
 },
 {
-"titolo": "Aumenti sigarette e tabacco",
+"titolo": "L’anno della slopaganda",
+"fonte": "Sky TG24"
+},
+{
+"titolo": "Così il web si affaccia al 2027",
 "fonte": "Sky TG24"
 },
 {
@@ -138,7 +150,19 @@
 "fonte": "la Repubblica"
 },
 {
+"titolo": "La coda dell'occhio",
+"fonte": "la Repubblica"
+},
+{
+"titolo": "La perfetta macchina da propaganda",
+"fonte": "la Repubblica"
+},
+{
 "titolo": "Istruzioni per feste indimenticabili",
+"fonte": "la Repubblica"
+},
+{
+"titolo": "I piatti delle tradizioni natalizie regionali",
 "fonte": "la Repubblica"
 },
 {
@@ -146,7 +170,7 @@
 "fonte": "la Repubblica"
 },
 {
-"titolo": "Come riconoscere un’e-mail di phishing",
+"titolo": "Dal grasso di bue ai super peptidi",
 "fonte": "la Repubblica"
 },
 {
@@ -154,19 +178,7 @@
 "fonte": "la Repubblica"
 },
 {
-"titolo": "Ok alla cannabis terapeutica",
-"fonte": "la Repubblica"
-},
-{
 "titolo": "Intelligenza artificiale e salute",
-"fonte": "la Repubblica"
-},
-{
-"titolo": "La lumaca sfuggita all’estinzione",
-"fonte": "la Repubblica"
-},
-{
-"titolo": "Ti chiamano e riattaccano subito",
 "fonte": "la Repubblica"
 },
 {
@@ -182,7 +194,55 @@
 "fonte": "la Repubblica"
 },
 {
-"titolo": "At the home of… All episodes",
+"titolo": "Il cuore si protegge anche in cucina",
+"fonte": "la Repubblica"
+},
+{
+"titolo": "Serie tv: cucina cinese",
+"fonte": "la Repubblica"
+},
+{
+"titolo": "Un antropologo in cucina",
+"fonte": "la Repubblica"
+},
+{
+"titolo": "Gusto e scienza",
+"fonte": "la Repubblica"
+},
+{
+"titolo": "Quando il cibo incontra il cinema",
+"fonte": "la Repubblica"
+},
+{
+"titolo": "Il panettone del tredicenne",
+"fonte": "la Repubblica"
+},
+{
+"titolo": "Un po’ tavola calda",
+"fonte": "la Repubblica"
+},
+{
+"titolo": "Il suono degli affetti nelle feste",
+"fonte": "la Repubblica"
+},
+{
+"titolo": "L’ultima corsa al panettone",
+"fonte": "la Repubblica"
+},
+{
+"titolo": "Il concertone entra nel vivo",
+"fonte": "la Repubblica"
+},
+{
+"titolo": "Più turisti quest’anno per lo sci",
+"fonte": "la Repubblica"
+},
+{
+"titolo": "Diritti dei bambini",
+"fonte": "la Repubblica"
+},
+{
+"titolo": "Turismo del suono",
 "fonte": "la Repubblica"
 },
 {
@@ -198,10 +258,6 @@
 "fonte": "la Repubblica"
 },
 {
-"titolo": "Nel nuovo presepe laico",
-"fonte": "la Repubblica"
-},
-{
 "titolo": "Festività austere con pochi acquisti",
 "fonte": "la Repubblica"
 },
@@ -210,11 +266,7 @@
 "fonte": "la Repubblica"
 },
 {
-"titolo": "Case: i prezzi potrebbero scendere",
-"fonte": "la Repubblica"
-},
-{
-"titolo": "Quelle menti geniali",
+"titolo": "Se il pensiero triste si fa lacrima",
 "fonte": "la Repubblica"
 },
 {
@@ -222,15 +274,15 @@
 "fonte": "la Repubblica"
 },
 {
-"titolo": "La fine dell’anno",
-"fonte": "la Repubblica"
-},
-{
 "titolo": "Le feste della città solidale",
 "fonte": "la Repubblica"
 },
 {
-"titolo": "Il suono degli affetti nelle feste",
+"titolo": "Essere al servizio di",
+"fonte": "la Repubblica"
+},
+{
+"titolo": "Cenoni senza camerieri",
 "fonte": "la Repubblica"
 },
 {
@@ -250,23 +302,11 @@
 "fonte": "la Repubblica"
 },
 {
-"titolo": "Più soldi ai prof",
-"fonte": "la Repubblica"
-},
-{
-"titolo": "Nessun quartiere è troppo lontano",
-"fonte": "la Repubblica"
-},
-{
-"titolo": "Profilo di giuliag",
+"titolo": "Il canzoniere italiano",
 "fonte": "la Repubblica"
 },
 {
 "titolo": "Sapere riconoscere le emozioni",
-"fonte": "la Repubblica"
-},
-{
-"titolo": "Il canzoniere italiano",
 "fonte": "la Repubblica"
 },
 {
@@ -278,19 +318,19 @@
 "fonte": "la Repubblica"
 },
 {
+"titolo": "Italiano per stranieri",
+"fonte": "la Repubblica"
+},
+{
+"titolo": "Un anno dopo il trapianto di cuore",
+"fonte": "la Repubblica"
+},
+{
 "titolo": "Passione arrampicata per 20mila piemontesi",
 "fonte": "la Repubblica"
 },
 {
-"titolo": "Il raid di precisione",
-"fonte": "la Repubblica"
-},
-{
 "titolo": "Cane resta incastrato tra due muri",
-"fonte": "Corriere della Sera"
-},
-{
-"titolo": "Cani negli ambienti di lavoro",
 "fonte": "Corriere della Sera"
 },
 {
@@ -306,27 +346,7 @@
 "fonte": "Corriere della Sera"
 },
 {
-"titolo": "Questi chef hanno mollato tutto",
-"fonte": "Corriere della Sera"
-},
-{
-"titolo": "Allenarsi a casa in 3 minuti",
-"fonte": "Corriere della Sera"
-},
-{
-"titolo": "La solidarietà non va in vacanza",
-"fonte": "Corriere della Sera"
-},
-{
-"titolo": "Le finestre annerite",
-"fonte": "Corriere della Sera"
-},
-{
-"titolo": "Mare (e caldo)",
-"fonte": "Corriere della Sera"
-},
-{
-"titolo": "Tra laghetti alpini e distese di rododendri",
+"titolo": "Una montagna di libri",
 "fonte": "Corriere della Sera"
 },
 {
@@ -334,7 +354,11 @@
 "fonte": "Corriere della Sera"
 },
 {
-"titolo": "Una montagna di libri",
+"titolo": "I semi del mondo",
+"fonte": "Corriere della Sera"
+},
+{
+"titolo": "Scopri la prossima gallery",
 "fonte": "Corriere della Sera"
 },
 {
@@ -342,23 +366,19 @@
 "fonte": "Corriere della Sera"
 },
 {
+"titolo": "Mare (e caldo)",
+"fonte": "Corriere della Sera"
+},
+{
 "titolo": "Valanghe e laghi ghiacciati",
 "fonte": "Corriere della Sera"
 },
 {
-"titolo": "Neve in montagna",
-"fonte": "Corriere della Sera"
-},
-{
-"titolo": "Paese di giovani",
+"titolo": "La grande festa della luce",
 "fonte": "Corriere della Sera"
 },
 {
 "titolo": "L'annuncio sotto l'albero",
-"fonte": "Corriere della Sera"
-},
-{
-"titolo": "Dall’«io» al «noi",
 "fonte": "Corriere della Sera"
 },
 {
@@ -378,11 +398,11 @@
 "fonte": "Corriere della Sera"
 },
 {
-"titolo": "Quanti buffoni da «larifari»",
+"titolo": "Ma quando è nato",
 "fonte": "Corriere della Sera"
 },
 {
-"titolo": "La corsa al baratro",
+"titolo": "Non solo forza e resistenza",
 "fonte": "Corriere della Sera"
 },
 {
@@ -394,8 +414,8 @@
 "fonte": "Corriere della Sera"
 },
 {
-"titolo": "Doppio femminicidio: «C’è la premeditazione»",
-"fonte": "il Centro"
+"titolo": "Roma nel 2027",
+"fonte": "Corriere della Sera"
 },
 {
 "titolo": "Manda alla ex una bottiglia di acido",
@@ -410,11 +430,7 @@
 "fonte": "Corriere dello Sport"
 },
 {
-"titolo": "Quanto incassano calcio",
-"fonte": "Corriere dello Sport"
-},
-{
-"titolo": "Dalle festività al nuovo anno",
+"titolo": "A seguito di revisione",
 "fonte": "Corriere dello Sport"
 },
 {
@@ -426,16 +442,12 @@
 "fonte": "Corriere dello Sport"
 },
 {
-"titolo": "Quella battuta sui salmoni e sugli squali",
+"titolo": "Palestra ancora ko",
 "fonte": "Corriere dello Sport"
 },
 {
 "titolo": "Nel weekend va in scena l'11a giornata",
 "fonte": "Corriere dello Sport"
-},
-{
-"titolo": "Pesca di frodo",
-"fonte": "Il Sole 24 Ore"
 },
 {
 "titolo": "Quando non ci saranno più i computer",
@@ -446,7 +458,27 @@
 "fonte": "Il Sole 24 Ore"
 },
 {
-"titolo": "Ricci di mare",
+"titolo": "Capodanno e solidarietà",
+"fonte": "Il Sole 24 Ore"
+},
+{
+"titolo": "Dai farmaci alla card anziani",
+"fonte": "Il Sole 24 Ore"
+},
+{
+"titolo": "camilla russo, le ultime notizie",
+"fonte": "Il Sole 24 Ore"
+},
+{
+"titolo": "informest, le ultime notizie",
+"fonte": "Il Sole 24 Ore"
+},
+{
+"titolo": "Bonus mamme 2026",
+"fonte": "Il Sole 24 Ore"
+},
+{
+"titolo": "pressing fieg, le ultime notizie",
 "fonte": "Il Sole 24 Ore"
 },
 {
@@ -454,7 +486,7 @@
 "fonte": "Il Sole 24 Ore"
 },
 {
-"titolo": "informest, le ultime notizie",
+"titolo": "Conto alla rovescia",
 "fonte": "Il Sole 24 Ore"
 },
 {
@@ -478,7 +510,23 @@
 "fonte": "Il Sole 24 Ore"
 },
 {
+"titolo": "Cinema e audiovisivo",
+"fonte": "Il Sole 24 Ore"
+},
+{
 "titolo": "Tornare e poi partire",
+"fonte": "Il Sole 24 Ore"
+},
+{
+"titolo": "Dieci spa d’hotel dove rigenerarsi",
+"fonte": "Il Sole 24 Ore"
+},
+{
+"titolo": "La sfida tech tutta italiana alla prevenzione",
+"fonte": "Il Sole 24 Ore"
+},
+{
+"titolo": "Anziani e clima",
 "fonte": "Il Sole 24 Ore"
 },
 {
@@ -486,15 +534,7 @@
 "fonte": "Il Sole 24 Ore"
 },
 {
-"titolo": "Costo del lavoro",
-"fonte": "Il Sole 24 Ore"
-},
-{
 "titolo": "Bonus triennale per le paritarie",
-"fonte": "Il Sole 24 Ore"
-},
-{
-"titolo": "I professori non puniscono",
 "fonte": "Il Sole 24 Ore"
 },
 {
@@ -502,11 +542,15 @@
 "fonte": "Il Sole 24 Ore"
 },
 {
-"titolo": "Errore sul rogito",
+"titolo": "I professori non puniscono",
 "fonte": "Il Sole 24 Ore"
 },
 {
-"titolo": "Campo largo trova l'intesa",
+"titolo": "Teachers do not punish",
+"fonte": "Il Sole 24 Ore"
+},
+{
+"titolo": "L'azzurro è il regalo che ci unisce",
 "fonte": "Il Sole 24 Ore"
 }
 ]
