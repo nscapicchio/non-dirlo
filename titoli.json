@@ -1,6 +1,10 @@
 {
-"data": "2026-12-31",
+"data": "2027-01-01",
 "titoli": [
+{
+"titolo": "Cinema italiano chiude il 2026 in crescita",
+"fonte": "Sky TG24"
+},
 {
 "titolo": "I migliori look delle star nel 2026",
 "fonte": "Sky TG24"
@@ -22,16 +26,20 @@
 "fonte": "Sky TG24"
 },
 {
-"titolo": "Le 16 canzoni che raccontano il 2026",
+"titolo": "Calendario lunare di gennaio 2027",
 "fonte": "Sky TG24"
 },
 {
-"titolo": "Arte nelle periferie",
+"titolo": "Auguri di buon anno",
 "fonte": "Sky TG24"
 },
 {
 "titolo": "I 30 fumetti migliori del 2026",
 "fonte": "Sky TG24"
+},
+{
+"titolo": "Roma lavora ai rinnovi",
+"fonte": "Sky Sport"
 },
 {
 "titolo": "Il 2027 sarà l'anno di...",
@@ -42,8 +50,12 @@
 "fonte": "Sky Sport"
 },
 {
-"titolo": "Premier, la gol collection della 18^ giornata",
+"titolo": "Calciomercato, le news del 31 dicembre",
 "fonte": "Sky Sport"
+},
+{
+"titolo": "A piedi nudi nel parco",
+"fonte": "la Repubblica"
 },
 {
 "titolo": "Boom del cinema in sala nel 2026",
@@ -54,28 +66,8 @@
 "fonte": "la Repubblica"
 },
 {
-"titolo": "La brava moglie",
-"fonte": "la Repubblica"
-},
-{
-"titolo": "Il lunedì del cinema",
-"fonte": "la Repubblica"
-},
-{
-"titolo": "Quanto vale la racchetta d'oro",
+"titolo": "I grandi eventi sportivi del 2027",
 "fonte": "Corriere della Sera"
-},
-{
-"titolo": "Messi risponde alla lettera di una bambina",
-"fonte": "Corriere della Sera"
-},
-{
-"titolo": "Famiglia nel bosco",
-"fonte": "il Centro"
-},
-{
-"titolo": "Manda alla ex una bottiglia di acido",
-"fonte": "il Centro"
 },
 {
 "titolo": "Doppio femminicidio: «C’è la premeditazione»",
@@ -83,14 +75,6 @@
 },
 {
 "titolo": "Una giustizia troppo lenta",
-"fonte": "il Centro"
-},
-{
-"titolo": "Il veglione 2027 abruzzese è in casa",
-"fonte": "il Centro"
-},
-{
-"titolo": "Medici senza età",
 "fonte": "il Centro"
 },
 {
@@ -106,15 +90,7 @@
 "fonte": "Il Sole 24 Ore"
 },
 {
-"titolo": "Da pozzi domestici a simbolo di status",
-"fonte": "ANSA"
-},
-{
-"titolo": "Dialogo tra parola e immagine",
-"fonte": "ANSA"
-},
-{
-"titolo": "Per le feste",
+"titolo": "Dischi di inizio anno",
 "fonte": "ANSA"
 },
 {
@@ -134,11 +110,11 @@
 "fonte": "ANSA"
 },
 {
-"titolo": "'Te la do io la mozzarella'",
+"titolo": "Per le feste",
 "fonte": "ANSA"
 },
 {
-"titolo": "Maxi stretta su filiera olio",
+"titolo": "'Te la do io la mozzarella'",
 "fonte": "ANSA"
 },
 {
@@ -154,7 +130,7 @@
 "fonte": "Sky TG24"
 },
 {
-"titolo": "Cresce il turismo religioso",
+"titolo": "Famiglia nel bosco",
 "fonte": "Sky TG24"
 },
 {
@@ -162,35 +138,15 @@
 "fonte": "Sky TG24"
 },
 {
-"titolo": "Prezzi delle case",
-"fonte": "Sky TG24"
-},
-{
-"titolo": "L’anno della slopaganda",
-"fonte": "Sky TG24"
-},
-{
-"titolo": "L’economia del 2026",
-"fonte": "Sky TG24"
-},
-{
-"titolo": "Nuove uscite 2027",
-"fonte": "Sky TG24"
-},
-{
-"titolo": "Il messaggio di fine anno",
-"fonte": "Sky TG24"
-},
-{
-"titolo": "Roma, piano sicurezza e stretta sui botti",
-"fonte": "Sky TG24"
-},
-{
-"titolo": "Così il web si affaccia al 2027",
+"titolo": "Discorso fine anno",
 "fonte": "Sky TG24"
 },
 {
 "titolo": "Botti di fine anno",
+"fonte": "la Repubblica"
+},
+{
+"titolo": "Cani in montagna",
 "fonte": "la Repubblica"
 },
 {
@@ -202,10 +158,6 @@
 "fonte": "la Repubblica"
 },
 {
-"titolo": "I piatti delle tradizioni natalizie regionali",
-"fonte": "la Repubblica"
-},
-{
 "titolo": "Dal grasso di bue ai superpeptidi",
 "fonte": "la Repubblica"
 },
@@ -214,11 +166,15 @@
 "fonte": "la Repubblica"
 },
 {
-"titolo": "Alba capitale dell’arte contemporanea",
+"titolo": "Mal di schiena",
 "fonte": "la Repubblica"
 },
 {
-"titolo": "Caldo anomalo in quota",
+"titolo": "Tornano le polmoniti",
+"fonte": "la Repubblica"
+},
+{
+"titolo": "Alba capitale dell’arte contemporanea",
 "fonte": "la Repubblica"
 },
 {
@@ -234,7 +190,7 @@
 "fonte": "la Repubblica"
 },
 {
-"titolo": "Il cuore si protegge anche in cucina",
+"titolo": "Ti ammazzo il fratello",
 "fonte": "la Repubblica"
 },
 {
@@ -242,11 +198,11 @@
 "fonte": "la Repubblica"
 },
 {
-"titolo": "Un antropologo in cucina",
+"titolo": "Il cuore si protegge anche in cucina",
 "fonte": "la Repubblica"
 },
 {
-"titolo": "Quando il cibo incontra il cinema",
+"titolo": "Un antropologo in cucina",
 "fonte": "la Repubblica"
 },
 {
@@ -254,15 +210,11 @@
 "fonte": "la Repubblica"
 },
 {
-"titolo": "Un po’ tavola calda",
+"titolo": "Piatti della tradizione e prezzi onesti",
 "fonte": "la Repubblica"
 },
 {
 "titolo": "La fine dell’anno",
-"fonte": "la Repubblica"
-},
-{
-"titolo": "Secondo intervento dopo dissezione aortica",
 "fonte": "la Repubblica"
 },
 {
@@ -282,7 +234,7 @@
 "fonte": "la Repubblica"
 },
 {
-"titolo": "Bambini senza famiglia",
+"titolo": "Case comunali senza riscaldamento",
 "fonte": "la Repubblica"
 },
 {
@@ -294,11 +246,7 @@
 "fonte": "la Repubblica"
 },
 {
-"titolo": "Le serie del 2026 da recuperare",
-"fonte": "la Repubblica"
-},
-{
-"titolo": "Capodanno nel mondo",
+"titolo": "Il lato oscuro dell’elettrificazione",
 "fonte": "la Repubblica"
 },
 {
@@ -314,15 +262,15 @@
 "fonte": "la Repubblica"
 },
 {
-"titolo": "Cenoni senza camerieri",
-"fonte": "la Repubblica"
-},
-{
 "titolo": "Il privilegio della noia",
 "fonte": "la Repubblica"
 },
 {
-"titolo": "Ponti e feste",
+"titolo": "Cenoni senza camerieri",
+"fonte": "la Repubblica"
+},
+{
+"titolo": "Non sono caduta",
 "fonte": "la Repubblica"
 },
 {
@@ -330,15 +278,11 @@
 "fonte": "la Repubblica"
 },
 {
-"titolo": "Profilo di astrox_1713",
+"titolo": "Bambini senza famiglia",
 "fonte": "la Repubblica"
 },
 {
 "titolo": "Mio figlio disabile ha 11 anni",
-"fonte": "la Repubblica"
-},
-{
-"titolo": "Il canzoniere italiano",
 "fonte": "la Repubblica"
 },
 {
@@ -354,10 +298,6 @@
 "fonte": "la Repubblica"
 },
 {
-"titolo": "Tutta la meraviglia della filosofia greca",
-"fonte": "la Repubblica"
-},
-{
 "titolo": "Il raid di precisione",
 "fonte": "la Repubblica"
 },
@@ -370,19 +310,27 @@
 "fonte": "Corriere della Sera"
 },
 {
+"titolo": "Salvano il cucciolo di alce dall'orso",
+"fonte": "Corriere della Sera"
+},
+{
 "titolo": "Le api sono esseri senzienti",
 "fonte": "Corriere della Sera"
 },
 {
-"titolo": "Questi chef hanno mollato tutto",
+"titolo": "Auguri di buon anno 2027",
 "fonte": "Corriere della Sera"
 },
 {
-"titolo": "Mare (e caldo)",
+"titolo": "Messi risponde alla lettera di una bambina",
 "fonte": "Corriere della Sera"
 },
 {
 "titolo": "I prodotti tech più acquistati del 2026",
+"fonte": "Corriere della Sera"
+},
+{
+"titolo": "Sentirsi come a casa",
 "fonte": "Corriere della Sera"
 },
 {
@@ -394,11 +342,27 @@
 "fonte": "Corriere della Sera"
 },
 {
+"titolo": "Tutti i ponti del 2027",
+"fonte": "Corriere della Sera"
+},
+{
+"titolo": "Scopri la prossima gallery",
+"fonte": "Corriere della Sera"
+},
+{
+"titolo": "L’inverno hygge ad alta quota",
+"fonte": "Corriere della Sera"
+},
+{
 "titolo": "Neve e caldo record in montagna",
 "fonte": "Corriere della Sera"
 },
 {
-"titolo": "Ponti del 2027",
+"titolo": "Paese di giovani",
+"fonte": "Corriere della Sera"
+},
+{
+"titolo": "Valanghe e laghi ghiacciati",
 "fonte": "Corriere della Sera"
 },
 {
@@ -406,15 +370,11 @@
 "fonte": "Corriere della Sera"
 },
 {
-"titolo": "L'annuncio sotto l'albero",
-"fonte": "Corriere della Sera"
-},
-{
 "titolo": "I balli in strada",
 "fonte": "Corriere della Sera"
 },
 {
-"titolo": "Tutti i ponti del 2027",
+"titolo": "Per i suoi 12 anni",
 "fonte": "Corriere della Sera"
 },
 {
@@ -422,23 +382,15 @@
 "fonte": "Corriere della Sera"
 },
 {
+"titolo": "Capodanno 2027 nel mondo",
+"fonte": "Corriere della Sera"
+},
+{
 "titolo": "Il deputato ucraino",
 "fonte": "Corriere della Sera"
 },
 {
-"titolo": "Roma nel 2027",
-"fonte": "Corriere della Sera"
-},
-{
-"titolo": "Auguri di buon anno 2027",
-"fonte": "Corriere della Sera"
-},
-{
 "titolo": "Niente brindisi (alcolici) per i bambini",
-"fonte": "Corriere della Sera"
-},
-{
-"titolo": "31 dicembre 2026",
 "fonte": "Corriere della Sera"
 },
 {
@@ -450,19 +402,11 @@
 "fonte": "Corriere della Sera"
 },
 {
-"titolo": "La barbarie del possesso",
-"fonte": "Corriere della Sera"
-},
-{
 "titolo": "I 10 look più iconici del 2026",
 "fonte": "Corriere della Sera"
 },
 {
 "titolo": "Non solo forza e resistenza",
-"fonte": "Corriere della Sera"
-},
-{
-"titolo": "Sport con influenza e raffreddore",
 "fonte": "Corriere della Sera"
 },
 {
@@ -472,6 +416,18 @@
 {
 "titolo": "Il coraggio di innovare",
 "fonte": "Corriere della Sera"
+},
+{
+"titolo": "Roma nel 2027",
+"fonte": "Corriere della Sera"
+},
+{
+"titolo": "Il veglione 2027 abruzzese è in casa",
+"fonte": "il Centro"
+},
+{
+"titolo": "Manda alla ex una bottiglia di acido",
+"fonte": "il Centro"
 },
 {
 "titolo": "Capodanno abruzzese ad alta quota",
@@ -484,10 +440,6 @@
 {
 "titolo": "Fermo pesca di fine anno",
 "fonte": "il Centro"
-},
-{
-"titolo": "Dai calciatori ai tennisti e i piloti",
-"fonte": "Corriere dello Sport"
 },
 {
 "titolo": "A seguito di revisione",
@@ -506,11 +458,15 @@
 "fonte": "Corriere dello Sport"
 },
 {
-"titolo": "Quando non ci saranno più i computer",
+"titolo": "Capodanno con freddo e nevicate",
 "fonte": "Il Sole 24 Ore"
 },
 {
 "titolo": "Capodanno e solidarietà",
+"fonte": "Il Sole 24 Ore"
+},
+{
+"titolo": "Dall’aerospazio al biomedicale",
 "fonte": "Il Sole 24 Ore"
 },
 {
@@ -522,6 +478,14 @@
 "fonte": "Il Sole 24 Ore"
 },
 {
+"titolo": "Il righello non educa il cuore",
+"fonte": "Il Sole 24 Ore"
+},
+{
+"titolo": "daviode madeddu, le ultime notizie",
+"fonte": "Il Sole 24 Ore"
+},
+{
 "titolo": "ungheria stop, le ultime notizie",
 "fonte": "Il Sole 24 Ore"
 },
@@ -530,35 +494,15 @@
 "fonte": "Il Sole 24 Ore"
 },
 {
-"titolo": "camilla russo, le ultime notizie",
+"titolo": "cnipa all, le ultime notizie",
+"fonte": "Il Sole 24 Ore"
+},
+{
+"titolo": "exane chesottolinea, le ultime notizie",
 "fonte": "Il Sole 24 Ore"
 },
 {
 "titolo": "Bonus mamme 2026",
-"fonte": "Il Sole 24 Ore"
-},
-{
-"titolo": "informest, le ultime notizie",
-"fonte": "Il Sole 24 Ore"
-},
-{
-"titolo": "pressing fieg, le ultime notizie",
-"fonte": "Il Sole 24 Ore"
-},
-{
-"titolo": "maria chiara pieroni, le ultime notizie",
-"fonte": "Il Sole 24 Ore"
-},
-{
-"titolo": "frank aquila, le ultime notizie",
-"fonte": "Il Sole 24 Ore"
-},
-{
-"titolo": "patrick keating, le ultime notizie",
-"fonte": "Il Sole 24 Ore"
-},
-{
-"titolo": "office of thrift supervisione",
 "fonte": "Il Sole 24 Ore"
 },
 {
@@ -603,10 +547,6 @@
 },
 {
 "titolo": "Idee per brillare",
-"fonte": "Il Sole 24 Ore"
-},
-{
-"titolo": "Il punto legislativo",
 "fonte": "Il Sole 24 Ore"
 }
 ]
