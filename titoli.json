@@ -1,6 +1,10 @@
 {
-"data": "2027-01-01",
+"data": "2027-01-02",
 "titoli": [
+{
+"titolo": "18 serie tv da vedere a gennaio",
+"fonte": "Sky TG24"
+},
 {
 "titolo": "Cinema italiano chiude il 2026 in crescita",
 "fonte": "Sky TG24"
@@ -38,19 +42,11 @@
 "fonte": "Sky TG24"
 },
 {
+"titolo": "Il primo autogol del 2027 è incredibile",
+"fonte": "Sky Sport"
+},
+{
 "titolo": "Roma lavora ai rinnovi",
-"fonte": "Sky Sport"
-},
-{
-"titolo": "Il 2027 sarà l'anno di...",
-"fonte": "Sky Sport"
-},
-{
-"titolo": "Verso il nuovo anno",
-"fonte": "Sky Sport"
-},
-{
-"titolo": "Calciomercato, le news del 31 dicembre",
 "fonte": "Sky Sport"
 },
 {
@@ -58,23 +54,39 @@
 "fonte": "la Repubblica"
 },
 {
-"titolo": "Boom del cinema in sala nel 2026",
-"fonte": "la Repubblica"
-},
-{
-"titolo": "Basta arroganza yankee",
-"fonte": "la Repubblica"
+"titolo": "Cosa cambia nel calciomercato dal 2027",
+"fonte": "Corriere della Sera"
 },
 {
 "titolo": "I grandi eventi sportivi del 2027",
 "fonte": "Corriere della Sera"
 },
 {
-"titolo": "Doppio femminicidio: «C’è la premeditazione»",
+"titolo": "Famiglia nel bosco",
 "fonte": "il Centro"
 },
 {
-"titolo": "Una giustizia troppo lenta",
+"titolo": "Fermo pesca di fine anno",
+"fonte": "il Centro"
+},
+{
+"titolo": "Il veglione 2027 abruzzese è in casa",
+"fonte": "il Centro"
+},
+{
+"titolo": "Capodanno abruzzese ad alta quota",
+"fonte": "il Centro"
+},
+{
+"titolo": "Finisce l’anno ma non la nostra lotta",
+"fonte": "il Centro"
+},
+{
+"titolo": "Il grido degli armatori",
+"fonte": "il Centro"
+},
+{
+"titolo": "Doppio femminicidio: «C’è la premeditazione»",
 "fonte": "il Centro"
 },
 {
@@ -90,11 +102,11 @@
 "fonte": "Il Sole 24 Ore"
 },
 {
-"titolo": "Dischi di inizio anno",
+"titolo": "'Gatti da divinità a pop icon'",
 "fonte": "ANSA"
 },
 {
-"titolo": "I ponti del 2027",
+"titolo": "Dischi di inizio anno",
 "fonte": "ANSA"
 },
 {
@@ -122,19 +134,15 @@
 "fonte": "Sky TG24"
 },
 {
-"titolo": "Caldo anomalo e forti nevicate",
-"fonte": "Sky TG24"
-},
-{
 "titolo": "Notizie di cronaca 2026",
 "fonte": "Sky TG24"
 },
 {
-"titolo": "Famiglia nel bosco",
+"titolo": "Capodanno 2027, presenze record in montagna",
 "fonte": "Sky TG24"
 },
 {
-"titolo": "Costretta a prostituirsi dal fidanzato",
+"titolo": "Caldo anomalo e forti nevicate",
 "fonte": "Sky TG24"
 },
 {
@@ -142,11 +150,23 @@
 "fonte": "Sky TG24"
 },
 {
+"titolo": "Costretta a prostituirsi dal fidanzato",
+"fonte": "Sky TG24"
+},
+{
+"titolo": "Niente di nuovo ma molto di buono",
+"fonte": "la Repubblica"
+},
+{
 "titolo": "Botti di fine anno",
 "fonte": "la Repubblica"
 },
 {
 "titolo": "Cani in montagna",
+"fonte": "la Repubblica"
+},
+{
+"titolo": "Cani e gatti smarriti o abbandonati",
 "fonte": "la Repubblica"
 },
 {
@@ -158,23 +178,11 @@
 "fonte": "la Repubblica"
 },
 {
-"titolo": "Dal grasso di bue ai superpeptidi",
-"fonte": "la Repubblica"
-},
-{
 "titolo": "L’anno che verrà: nuove visioni in cucina",
 "fonte": "la Repubblica"
 },
 {
-"titolo": "Mal di schiena",
-"fonte": "la Repubblica"
-},
-{
 "titolo": "Tornano le polmoniti",
-"fonte": "la Repubblica"
-},
-{
-"titolo": "Alba capitale dell’arte contemporanea",
 "fonte": "la Repubblica"
 },
 {
@@ -190,7 +198,7 @@
 "fonte": "la Repubblica"
 },
 {
-"titolo": "Ti ammazzo il fratello",
+"titolo": "Fake news sul cibo",
 "fonte": "la Repubblica"
 },
 {
@@ -206,7 +214,7 @@
 "fonte": "la Repubblica"
 },
 {
-"titolo": "Il panettone del tredicenne",
+"titolo": "Il sushi senza pesce e senza riso",
 "fonte": "la Repubblica"
 },
 {
@@ -214,7 +222,11 @@
 "fonte": "la Repubblica"
 },
 {
-"titolo": "La fine dell’anno",
+"titolo": "Secondo intervento dopo dissezione aortica",
+"fonte": "la Repubblica"
+},
+{
+"titolo": "Il lato oscuro dell’elettrificazione",
 "fonte": "la Repubblica"
 },
 {
@@ -222,19 +234,11 @@
 "fonte": "la Repubblica"
 },
 {
+"titolo": "Una stagione in un’ora",
+"fonte": "la Repubblica"
+},
+{
 "titolo": "Più turisti quest’anno per lo sci",
-"fonte": "la Repubblica"
-},
-{
-"titolo": "Il suono degli affetti nelle feste",
-"fonte": "la Repubblica"
-},
-{
-"titolo": "Diritti dei bambini",
-"fonte": "la Repubblica"
-},
-{
-"titolo": "Case comunali senza riscaldamento",
 "fonte": "la Repubblica"
 },
 {
@@ -246,10 +250,6 @@
 "fonte": "la Repubblica"
 },
 {
-"titolo": "Il lato oscuro dell’elettrificazione",
-"fonte": "la Repubblica"
-},
-{
 "titolo": "Auguri di fine anno 2026",
 "fonte": "la Repubblica"
 },
@@ -258,7 +258,7 @@
 "fonte": "la Repubblica"
 },
 {
-"titolo": "Un romanzo sotto l’albero",
+"titolo": "Sei di mia proprietà",
 "fonte": "la Repubblica"
 },
 {
@@ -266,11 +266,23 @@
 "fonte": "la Repubblica"
 },
 {
-"titolo": "Cenoni senza camerieri",
+"titolo": "Il suono degli affetti nelle feste",
 "fonte": "la Repubblica"
 },
 {
 "titolo": "Non sono caduta",
+"fonte": "la Repubblica"
+},
+{
+"titolo": "Cenoni senza camerieri",
+"fonte": "la Repubblica"
+},
+{
+"titolo": "Alcuni sono andati giù subito",
+"fonte": "la Repubblica"
+},
+{
+"titolo": "Diritti dei bambini",
 "fonte": "la Repubblica"
 },
 {
@@ -294,6 +306,18 @@
 "fonte": "la Repubblica"
 },
 {
+"titolo": "Soccorsi in mare",
+"fonte": "la Repubblica"
+},
+{
+"titolo": "Ho lasciato tutto per insegnare",
+"fonte": "la Repubblica"
+},
+{
+"titolo": "La mappa della disparità",
+"fonte": "la Repubblica"
+},
+{
 "titolo": "Passione arrampicata per 20mila piemontesi",
 "fonte": "la Repubblica"
 },
@@ -306,10 +330,6 @@
 "fonte": "Corriere della Sera"
 },
 {
-"titolo": "A cena sulla neve",
-"fonte": "Corriere della Sera"
-},
-{
 "titolo": "Salvano il cucciolo di alce dall'orso",
 "fonte": "Corriere della Sera"
 },
@@ -318,7 +338,7 @@
 "fonte": "Corriere della Sera"
 },
 {
-"titolo": "Auguri di buon anno 2027",
+"titolo": "Dopo il rosa e il grigio",
 "fonte": "Corriere della Sera"
 },
 {
@@ -330,7 +350,11 @@
 "fonte": "Corriere della Sera"
 },
 {
-"titolo": "Sentirsi come a casa",
+"titolo": "Attacco hacker alla sanità toscana",
+"fonte": "Corriere della Sera"
+},
+{
+"titolo": "Feste in viaggio",
 "fonte": "Corriere della Sera"
 },
 {
@@ -338,7 +362,11 @@
 "fonte": "Corriere della Sera"
 },
 {
-"titolo": "Capodanno da quasi tutto esaurito",
+"titolo": "Sentirsi come a casa",
+"fonte": "Corriere della Sera"
+},
+{
+"titolo": "L’inverno hygge ad alta quota",
 "fonte": "Corriere della Sera"
 },
 {
@@ -346,11 +374,11 @@
 "fonte": "Corriere della Sera"
 },
 {
-"titolo": "Scopri la prossima gallery",
+"titolo": "Capodanno da quasi tutto esaurito",
 "fonte": "Corriere della Sera"
 },
 {
-"titolo": "L’inverno hygge ad alta quota",
+"titolo": "Scopri la prossima gallery",
 "fonte": "Corriere della Sera"
 },
 {
@@ -362,7 +390,15 @@
 "fonte": "Corriere della Sera"
 },
 {
-"titolo": "Valanghe e laghi ghiacciati",
+"titolo": "Il mondo come una passerella",
+"fonte": "Corriere della Sera"
+},
+{
+"titolo": "Tre mostre per il 2027",
+"fonte": "Corriere della Sera"
+},
+{
+"titolo": "Il calcio del 2026 in musica",
 "fonte": "Corriere della Sera"
 },
 {
@@ -390,11 +426,11 @@
 "fonte": "Corriere della Sera"
 },
 {
-"titolo": "Niente brindisi (alcolici) per i bambini",
+"titolo": "Auguri di buon anno 2027",
 "fonte": "Corriere della Sera"
 },
 {
-"titolo": "Il nostro umanesimo cristiano",
+"titolo": "Niente brindisi (alcolici) per i bambini",
 "fonte": "Corriere della Sera"
 },
 {
@@ -402,7 +438,7 @@
 "fonte": "Corriere della Sera"
 },
 {
-"titolo": "I 10 look più iconici del 2026",
+"titolo": "Eventi e scadenze del 31 dicembre 2026",
 "fonte": "Corriere della Sera"
 },
 {
@@ -410,7 +446,7 @@
 "fonte": "Corriere della Sera"
 },
 {
-"titolo": "Chi ci ha lasciato nel 2026",
+"titolo": "15 mostre bellissime da vedere a gennaio",
 "fonte": "Corriere della Sera"
 },
 {
@@ -422,24 +458,12 @@
 "fonte": "Corriere della Sera"
 },
 {
-"titolo": "Il veglione 2027 abruzzese è in casa",
-"fonte": "il Centro"
-},
-{
-"titolo": "Manda alla ex una bottiglia di acido",
-"fonte": "il Centro"
-},
-{
-"titolo": "Capodanno abruzzese ad alta quota",
-"fonte": "il Centro"
-},
-{
 "titolo": "Le asportano una massa di 30 chili",
 "fonte": "il Centro"
 },
 {
-"titolo": "Fermo pesca di fine anno",
-"fonte": "il Centro"
+"titolo": "Lazio da urlo",
+"fonte": "Corriere dello Sport"
 },
 {
 "titolo": "A seguito di revisione",
@@ -458,6 +482,10 @@
 "fonte": "Corriere dello Sport"
 },
 {
+"titolo": "Caro vita e incertezza frenano l’arredo",
+"fonte": "Il Sole 24 Ore"
+},
+{
 "titolo": "Capodanno con freddo e nevicate",
 "fonte": "Il Sole 24 Ore"
 },
@@ -474,11 +502,19 @@
 "fonte": "Il Sole 24 Ore"
 },
 {
+"titolo": "Dai chip ai robot",
+"fonte": "Il Sole 24 Ore"
+},
+{
 "titolo": "Dai farmaci alla card anziani",
 "fonte": "Il Sole 24 Ore"
 },
 {
 "titolo": "Il righello non educa il cuore",
+"fonte": "Il Sole 24 Ore"
+},
+{
+"titolo": "Liste d’attesa per la cataratta",
 "fonte": "Il Sole 24 Ore"
 },
 {
@@ -499,10 +535,6 @@
 },
 {
 "titolo": "exane chesottolinea, le ultime notizie",
-"fonte": "Il Sole 24 Ore"
-},
-{
-"titolo": "Bonus mamme 2026",
 "fonte": "Il Sole 24 Ore"
 },
 {
@@ -534,6 +566,18 @@
 "fonte": "Il Sole 24 Ore"
 },
 {
+"titolo": "La fragilità come scelta",
+"fonte": "Il Sole 24 Ore"
+},
+{
+"titolo": "Prezzi e bollette, incubo carovita",
+"fonte": "Il Sole 24 Ore"
+},
+{
+"titolo": "Lavoro e salari, sfida al centrosinistra",
+"fonte": "Il Sole 24 Ore"
+},
+{
 "titolo": "Bonus triennale per le paritarie",
 "fonte": "Il Sole 24 Ore"
 },
@@ -547,6 +591,10 @@
 },
 {
 "titolo": "Idee per brillare",
+"fonte": "Il Sole 24 Ore"
+},
+{
+"titolo": "Bonus mamme 2026",
 "fonte": "Il Sole 24 Ore"
 }
 ]
